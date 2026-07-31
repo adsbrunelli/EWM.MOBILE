@@ -1,0 +1,30 @@
+{
+  "executive_kpis": [
+    "gross merchandise value",
+    "net revenue",
+    "active buyers",
+    "conversion rate",
+    "average order value",
+    "refund rate",
+    "seller payout",
+    "enterprise seat utilization"
+  ],
+  "product_kpis": [
+    "views",
+    "add-to-cart rate",
+    "purchase conversion",
+    "completion rate",
+    "rating",
+    "support incidents",
+    "refunds",
+    "revenue"
+  ],
+  "seller_kpis": [
+    "published products",
+    "gross sales",
+    "net payout",
+    "quality score",
+    "refund rate",
+    "review SLA"
+  ]
+}

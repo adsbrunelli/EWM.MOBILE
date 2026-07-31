@@ -1,0 +1,48 @@
+{
+  "version": "0.8.0",
+  "global_rules": [
+    {
+      "rule": "identity_verified",
+      "required": true
+    },
+    {
+      "rule": "terms_accepted",
+      "required": true
+    },
+    {
+      "rule": "required_learning_path_completed",
+      "required": true
+    },
+    {
+      "rule": "minimum_unit_completion",
+      "value_percent": 100
+    },
+    {
+      "rule": "minimum_formative_assessment_average",
+      "value_percent": 80
+    },
+    {
+      "rule": "required_labs_validated",
+      "required": true
+    },
+    {
+      "rule": "content_release_approved",
+      "required": true
+    },
+    {
+      "rule": "cooldown_respected",
+      "required": true
+    }
+  ],
+  "equivalency_policy": {
+    "allowed": true,
+    "requires_evidence": true,
+    "requires_manual_review": true,
+    "validity_months": 12
+  },
+  "accommodation_policy": {
+    "supported": true,
+    "manual_approval_required": true,
+    "audit_required": true
+  }
+}

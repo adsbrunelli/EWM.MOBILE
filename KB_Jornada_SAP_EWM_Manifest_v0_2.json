@@ -1,0 +1,80 @@
+{
+  "knowledge_base": "Jornada SAP EWM Academy",
+  "release": "0.2.0",
+  "release_date": "2026-07-31",
+  "phase": "Fase 1 - Etapa 5",
+  "status": "STANDARDIZED_DRAFT",
+  "previous_release": "0.1.0",
+  "standardization_policy": {
+    "canonical_id_pattern": "KB-EWM-######",
+    "legacy_ids_preserved_as_aliases": true,
+    "language": "pt-BR",
+    "article_schema_version": "0.2.0",
+    "unsupported_facts_added": false,
+    "non_sap_domains_receive_sap_applicability_not_applicable": true
+  },
+  "coverage": [
+    "Contexto atual do projeto",
+    "Resumos recuperados",
+    "File Library"
+  ],
+  "limitations": [
+    "Sem exportação integral de todos os transcripts",
+    "Customizing e casos de clientes não foram inventados",
+    "Revisão técnica obrigatória antes de publicação",
+    "Campos técnicos ausentes permanecem vazios ou sinalizados para revisão."
+  ],
+  "counts": {
+    "articles": 116,
+    "concepts_unique_normalized": 507,
+    "flows": 116,
+    "laboratories": 116,
+    "exercises": 464,
+    "faqs": 232,
+    "diagram_suggestions": 116,
+    "relationships": 295,
+    "source_gap_articles": 116
+  },
+  "domains": {
+    "Governança": 4,
+    "Fundamentos": 5,
+    "Master Data": 7,
+    "Inbound": 2,
+    "Internal Warehouse": 13,
+    "Outbound": 2,
+    "Physical Inventory": 2,
+    "Production Integration": 10,
+    "Quality Management": 5,
+    "Transportation": 7,
+    "Yard Management": 1,
+    "Labor Management": 1,
+    "MFS": 8,
+    "RF": 2,
+    "Automation": 1,
+    "Development": 3,
+    "Integration": 5,
+    "Performance": 6,
+    "Troubleshooting": 3,
+    "Best Practices": 2,
+    "Customer Projects": 1,
+    "Templates": 2,
+    "Prompt Library": 5,
+    "Marketing": 4,
+    "Academy": 4,
+    "GPT": 1,
+    "NotebookLM": 2,
+    "Mobile App": 2,
+    "Assets": 5,
+    "Glossary": 1
+  },
+  "quality_flags": {
+    "SOURCE_GAP": 116,
+    "REVIEW_OBJECT_CLASSIFICATION": 31,
+    "SUMMARY_TOO_SHORT": 2
+  },
+  "artifacts": {
+    "articles_jsonl": "KB_Jornada_SAP_EWM_Articles_v0_2.jsonl",
+    "master_markdown": "KB_Jornada_SAP_EWM_Academy_Master_v0_2.md",
+    "standardization_report": "KB_Jornada_SAP_EWM_Standardization_Report_v0_2.md"
+  }
+}

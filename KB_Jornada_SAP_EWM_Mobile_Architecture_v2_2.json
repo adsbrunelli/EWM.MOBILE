@@ -1,0 +1,49 @@
+{
+  "client": {
+    "framework": "Flutter",
+    "state_management": "Riverpod or Bloc",
+    "navigation": "go_router",
+    "local_database": "SQLite/Drift",
+    "secure_storage": "Keychain/Keystore",
+    "http_client": "Dio",
+    "analytics": "OpenTelemetry + product analytics SDK",
+    "crash_reporting": "Sentry or Firebase Crashlytics"
+  },
+  "backend_dependencies": [
+    "Identity Service",
+    "Learning Service",
+    "CMS Service",
+    "AI Service",
+    "Analytics Service",
+    "Notification Service",
+    "Billing Service",
+    "Certification Service"
+  ],
+  "offline_strategy": {
+    "model": "offline-first for selected content",
+    "downloadable_assets": [
+      "articles",
+      "course metadata",
+      "flashcards",
+      "PDFs",
+      "selected videos"
+    ],
+    "sync": "incremental sync with conflict detection",
+    "conflict_policy": "server-authoritative for published content; last-write-wins for learner notes with audit trail",
+    "encryption_required": true
+  },
+  "push_notifications": {
+    "providers": [
+      "APNs",
+      "Firebase Cloud Messaging"
+    ],
+    "use_cases": [
+      "learning reminders",
+      "course updates",
+      "new content",
+      "assessment deadlines",
+      "certificate expiration",
+      "system alerts"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+[
+  "User authenticates through OIDC and MFA where required.",
+  "Tenant and role context are enforced in every API call.",
+  "Learner can browse courses, paths, articles and lessons.",
+  "Selected content can be downloaded and opened offline.",
+  "Progress synchronizes after connectivity is restored.",
+  "AI assistant returns source-backed answers and supports abstention.",
+  "Push notifications respect user preferences and consent.",
+  "All critical analytics events are emitted.",
+  "Application passes accessibility, security and performance gates.",
+  "Release candidates are approved for TestFlight and Google Play internal testing."
+]

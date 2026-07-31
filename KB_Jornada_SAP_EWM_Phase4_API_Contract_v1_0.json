@@ -1,0 +1,82 @@
+{
+  "version": "v1",
+  "base_path": "/api/v1",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/content/articles",
+      "purpose": "listar artigos publicados"
+    },
+    {
+      "method": "GET",
+      "path": "/content/articles/{id}",
+      "purpose": "consultar artigo e versão"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/articles",
+      "purpose": "criar conteúdo"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/articles/{id}/submit-review",
+      "purpose": "submeter revisão"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/articles/{id}/publish",
+      "purpose": "publicar versão aprovada"
+    },
+    {
+      "method": "GET",
+      "path": "/search",
+      "purpose": "busca híbrida"
+    },
+    {
+      "method": "POST",
+      "path": "/assistant/query",
+      "purpose": "resposta RAG com evidências"
+    },
+    {
+      "method": "GET",
+      "path": "/learning/paths",
+      "purpose": "listar trilhas"
+    },
+    {
+      "method": "POST",
+      "path": "/learning/units/{id}/complete",
+      "purpose": "registrar conclusão"
+    },
+    {
+      "method": "POST",
+      "path": "/assessments/{id}/attempts",
+      "purpose": "iniciar tentativa formativa"
+    },
+    {
+      "method": "POST",
+      "path": "/events",
+      "purpose": "registrar evento analítico"
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "purpose": "saúde dos componentes"
+    }
+  ],
+  "response_contracts": {
+    "assistant": [
+      "answer",
+      "evidence",
+      "confidence",
+      "limitations",
+      "related_content",
+      "trace_id"
+    ],
+    "error": [
+      "code",
+      "message",
+      "trace_id",
+      "details"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "knowledge_base": "Jornada SAP EWM Academy",
+  "release": "0.3.0",
+  "release_date": "2026-07-31",
+  "status": "SAP_SOURCE_MAPPED",
+  "phase": "Fase 2 — Etapa 2",
+  "purpose": "Consolidação e mapeamento contra fontes oficiais SAP",
+  "counts": {
+    "articles": 116,
+    "not_applicable": 31,
+    "domain_source_only": 46,
+    "source_matched": 39,
+    "official_source_links": 185
+  },
+  "validation_policy": {
+    "source_mapping_is_not_claim_validation": true,
+    "technical_validation_complete": false,
+    "promotion_to_tech_review_requires_claim_level_review": true,
+    "allowed_primary_sources": [
+      "SAP Help Portal",
+      "SAP Learning",
+      "SAP Best Practices",
+      "SAP Signavio Process Navigator",
+      "SAP Notes com acesso autorizado"
+    ]
+  },
+  "domains": {
+    "Academy": 4,
+    "Assets": 5,
+    "Automation": 1,
+    "Best Practices": 2,
+    "Customer Projects": 1,
+    "Development": 3,
+    "Fundamentos": 5,
+    "GPT": 1,
+    "Glossary": 1,
+    "Governança": 4,
+    "Inbound": 2,
+    "Integration": 5,
+    "Internal Warehouse": 13,
+    "Labor Management": 1,
+    "MFS": 8,
+    "Marketing": 4,
+    "Master Data": 7,
+    "Mobile App": 2,
+    "NotebookLM": 2,
+    "Outbound": 2,
+    "Performance": 6,
+    "Physical Inventory": 2,
+    "Production Integration": 10,
+    "Prompt Library": 5,
+    "Quality Management": 5,
+    "RF": 2,
+    "Templates": 2,
+    "Transportation": 7,
+    "Troubleshooting": 3,
+    "Yard Management": 1
+  },
+  "artifacts": [
+    "KB_Jornada_SAP_EWM_Articles_v0_3.jsonl",
+    "KB_Jornada_SAP_EWM_SAP_Official_Validation_Matrix_v0_3.csv",
+    "KB_Jornada_SAP_EWM_SAP_Official_Consolidation_Report_v0_3.md",
+    "KB_Jornada_SAP_EWM_Academy_Master_v0_3.md"
+  ]
+}

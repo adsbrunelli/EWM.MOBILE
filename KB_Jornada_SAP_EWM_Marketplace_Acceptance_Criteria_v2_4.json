@@ -1,0 +1,12 @@
+[
+  "Only approved and published products are visible for purchase.",
+  "Product access is granted only after an active entitlement exists.",
+  "Tenant and user isolation are enforced in catalog, orders and entitlements.",
+  "Enterprise buyers can allocate and revoke seats with audit history.",
+  "Checkout calculates pricing, discounts and taxes through governed rules.",
+  "Refund completion revokes or adjusts associated entitlements.",
+  "Seller payouts reconcile sales, refunds, fees and taxes.",
+  "Search and recommendations respect SAP version and prerequisites.",
+  "Downloads use expiring signed URLs and malware-scanned assets.",
+  "Marketplace events feed the enterprise analytics platform."
+]

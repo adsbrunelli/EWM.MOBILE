@@ -1,0 +1,36 @@
+{
+  "environments": [
+    {
+      "name": "local",
+      "purpose": "developer workstation",
+      "data_policy": "synthetic only"
+    },
+    {
+      "name": "development",
+      "purpose": "continuous integration",
+      "data_policy": "synthetic or anonymized"
+    },
+    {
+      "name": "qa",
+      "purpose": "functional and integration testing",
+      "data_policy": "anonymized"
+    },
+    {
+      "name": "staging",
+      "purpose": "production-like validation",
+      "data_policy": "masked"
+    },
+    {
+      "name": "production",
+      "purpose": "live SaaS operation",
+      "data_policy": "controlled production data"
+    },
+    {
+      "name": "dr",
+      "purpose": "disaster recovery",
+      "data_policy": "encrypted replica"
+    }
+  ],
+  "promotion": "build once, promote same immutable artifact",
+  "configuration": "environment-specific configuration externalized from images"
+}

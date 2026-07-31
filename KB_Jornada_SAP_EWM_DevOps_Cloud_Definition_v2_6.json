@@ -1,0 +1,11 @@
+{
+  "program": "Jornada SAP EWM Academy",
+  "phase": "F5",
+  "stage": "F5-E7",
+  "name": "Enterprise DevOps & Cloud Platform",
+  "release": "2.6.0",
+  "status": "ENTERPRISE_DEVOPS_CLOUD_ARCHITECTURE_READY",
+  "objective": "Establish a secure, observable, resilient and automated cloud operating model for the Jornada SAP EWM Academy SaaS platform.",
+  "operating_model": "DevSecOps + SRE + FinOps",
+  "cloud_strategy": "cloud-agnostic architecture with provider-specific implementation modules"
+}

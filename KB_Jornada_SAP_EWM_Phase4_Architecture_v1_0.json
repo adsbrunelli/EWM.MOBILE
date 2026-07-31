@@ -1,0 +1,78 @@
+{
+  "architecture_style": "modular_monolith_first_with_extractable_services",
+  "frontends": [
+    {
+      "component": "Admin Web",
+      "purpose": "CMS, revisão, publicação e operação"
+    },
+    {
+      "component": "Learner Web/PWA",
+      "purpose": "trilhas, artigos, avaliações e progresso"
+    },
+    {
+      "component": "Mobile App",
+      "purpose": "consumo, flashcards e notificações",
+      "phase": "post-MVP"
+    }
+  ],
+  "backend_modules": [
+    "Identity & Access",
+    "Content Management",
+    "Search & Retrieval",
+    "Knowledge Graph",
+    "AI Orchestration",
+    "Learning & Progress",
+    "Assessment",
+    "Analytics Events",
+    "Release Management"
+  ],
+  "data_platform": [
+    {
+      "store": "PostgreSQL",
+      "usage": "conteúdo, usuários, workflow, aprendizagem e auditoria"
+    },
+    {
+      "store": "pgvector",
+      "usage": "embeddings e busca semântica"
+    },
+    {
+      "store": "OpenSearch",
+      "usage": "busca lexical e filtros",
+      "optional_for_mvp": true
+    },
+    {
+      "store": "Object Storage",
+      "usage": "imagens, PDFs, vídeos e anexos"
+    },
+    {
+      "store": "Redis",
+      "usage": "cache, sessões e filas leves"
+    },
+    {
+      "store": "Analytics Warehouse",
+      "usage": "eventos e KPIs",
+      "phase": "MVP-lite"
+    }
+  ],
+  "integration": [
+    "OpenAI-compatible LLM provider",
+    "Embedding provider",
+    "Email provider",
+    "Hotmart export adapter",
+    "NotebookLM export package",
+    "Credential provider (future)",
+    "SAP source monitoring (future)"
+  ],
+  "deployment": {
+    "containers": true,
+    "environments": [
+      "DEV",
+      "QA",
+      "UAT",
+      "PROD"
+    ],
+    "ci_cd": true,
+    "infrastructure_as_code": true,
+    "backup_and_restore": true
+  }
+}

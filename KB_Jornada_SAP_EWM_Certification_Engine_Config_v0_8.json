@@ -1,0 +1,33 @@
+{
+  "engine_name": "Jornada SAP EWM Academy Certification Engine",
+  "version": "0.8.0",
+  "status": "CERTIFICATION_ENGINE_BLUEPRINT_READY",
+  "certification_count": 5,
+  "exam_delivery": {
+    "supported_modes": [
+      "remote_proctored",
+      "test_center",
+      "supervised_lab"
+    ],
+    "live_delivery_enabled": false
+  },
+  "scoring": {
+    "scaled_scoring_supported": true,
+    "negative_marking": false,
+    "domain_minimums_enforced": true,
+    "practical_component_can_be_eliminatory": true
+  },
+  "publication_guardrail": {
+    "enabled": true,
+    "required_status": "CERTIFICATION_APPROVED",
+    "current_status": "BLOCKED"
+  },
+  "integrations": [
+    "Learning Engine",
+    "Enterprise CMS",
+    "Analytics Platform",
+    "Identity Provider",
+    "Payment Platform",
+    "Credential Verification Service"
+  ]
+}

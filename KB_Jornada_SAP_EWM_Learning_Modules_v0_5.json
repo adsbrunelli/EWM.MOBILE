@@ -1,0 +1,532 @@
+[
+  {
+    "id": "MOD-LEARN-001",
+    "title": "Governança",
+    "type": "domain_module",
+    "sequence": 1,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 4,
+    "learning_unit_ids": [
+      "LU-000002",
+      "LU-000001",
+      "LU-000003",
+      "LU-000004"
+    ],
+    "estimated_minutes": 340,
+    "entry_requirements": []
+  },
+  {
+    "id": "MOD-LEARN-002",
+    "title": "Fundamentos",
+    "type": "domain_module",
+    "sequence": 2,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 5,
+    "learning_unit_ids": [
+      "LU-000006",
+      "LU-000007",
+      "LU-000008",
+      "LU-000005",
+      "LU-000009"
+    ],
+    "estimated_minutes": 335,
+    "entry_requirements": []
+  },
+  {
+    "id": "MOD-LEARN-003",
+    "title": "Glossary",
+    "type": "domain_module",
+    "sequence": 3,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 1,
+    "learning_unit_ids": [
+      "LU-000116"
+    ],
+    "estimated_minutes": 75,
+    "entry_requirements": []
+  },
+  {
+    "id": "MOD-LEARN-004",
+    "title": "Master Data",
+    "type": "domain_module",
+    "sequence": 4,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 7,
+    "learning_unit_ids": [
+      "LU-000011",
+      "LU-000016",
+      "LU-000014",
+      "LU-000012",
+      "LU-000015",
+      "LU-000013",
+      "LU-000010"
+    ],
+    "estimated_minutes": 445,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-005",
+    "title": "Inbound",
+    "type": "domain_module",
+    "sequence": 5,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000017",
+      "LU-000018"
+    ],
+    "estimated_minutes": 135,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-006",
+    "title": "Internal Warehouse",
+    "type": "domain_module",
+    "sequence": 6,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 13,
+    "learning_unit_ids": [
+      "LU-000019",
+      "LU-000026",
+      "LU-000029",
+      "LU-000028",
+      "LU-000025",
+      "LU-000022",
+      "LU-000020",
+      "LU-000027",
+      "LU-000021",
+      "LU-000024",
+      "LU-000030",
+      "LU-000023",
+      "LU-000031"
+    ],
+    "estimated_minutes": 865,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-007",
+    "title": "Outbound",
+    "type": "domain_module",
+    "sequence": 7,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000032",
+      "LU-000033"
+    ],
+    "estimated_minutes": 140,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-008",
+    "title": "Physical Inventory",
+    "type": "domain_module",
+    "sequence": 8,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000035",
+      "LU-000034"
+    ],
+    "estimated_minutes": 130,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-009",
+    "title": "Production Integration",
+    "type": "domain_module",
+    "sequence": 9,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 10,
+    "learning_unit_ids": [
+      "LU-000037",
+      "LU-000042",
+      "LU-000036",
+      "LU-000038",
+      "LU-000041",
+      "LU-000045",
+      "LU-000039",
+      "LU-000044",
+      "LU-000043",
+      "LU-000040"
+    ],
+    "estimated_minutes": 670,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-010",
+    "title": "Quality Management",
+    "type": "domain_module",
+    "sequence": 10,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 5,
+    "learning_unit_ids": [
+      "LU-000048",
+      "LU-000050",
+      "LU-000049",
+      "LU-000047",
+      "LU-000046"
+    ],
+    "estimated_minutes": 320,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-011",
+    "title": "Transportation",
+    "type": "domain_module",
+    "sequence": 11,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 7,
+    "learning_unit_ids": [
+      "LU-000052",
+      "LU-000054",
+      "LU-000051",
+      "LU-000055",
+      "LU-000057",
+      "LU-000053",
+      "LU-000056"
+    ],
+    "estimated_minutes": 465,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-012",
+    "title": "Yard Management",
+    "type": "domain_module",
+    "sequence": 12,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 1,
+    "learning_unit_ids": [
+      "LU-000058"
+    ],
+    "estimated_minutes": 65,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-013",
+    "title": "Labor Management",
+    "type": "domain_module",
+    "sequence": 13,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 1,
+    "learning_unit_ids": [
+      "LU-000059"
+    ],
+    "estimated_minutes": 70,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-014",
+    "title": "RF",
+    "type": "domain_module",
+    "sequence": 14,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000069",
+      "LU-000068"
+    ],
+    "estimated_minutes": 135,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-015",
+    "title": "MFS",
+    "type": "domain_module",
+    "sequence": 15,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 8,
+    "learning_unit_ids": [
+      "LU-000067",
+      "LU-000064",
+      "LU-000060",
+      "LU-000061",
+      "LU-000062",
+      "LU-000063",
+      "LU-000066",
+      "LU-000065"
+    ],
+    "estimated_minutes": 675,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-016",
+    "title": "Automation",
+    "type": "domain_module",
+    "sequence": 16,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 1,
+    "learning_unit_ids": [
+      "LU-000070"
+    ],
+    "estimated_minutes": 70,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-017",
+    "title": "Integration",
+    "type": "domain_module",
+    "sequence": 17,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 5,
+    "learning_unit_ids": [
+      "LU-000075",
+      "LU-000076",
+      "LU-000077",
+      "LU-000078",
+      "LU-000074"
+    ],
+    "estimated_minutes": 395,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-018",
+    "title": "Development",
+    "type": "domain_module",
+    "sequence": 18,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 3,
+    "learning_unit_ids": [
+      "LU-000073",
+      "LU-000071",
+      "LU-000072"
+    ],
+    "estimated_minutes": 240,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-019",
+    "title": "Performance",
+    "type": "domain_module",
+    "sequence": 19,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 6,
+    "learning_unit_ids": [
+      "LU-000083",
+      "LU-000082",
+      "LU-000079",
+      "LU-000080",
+      "LU-000081",
+      "LU-000084"
+    ],
+    "estimated_minutes": 400,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-020",
+    "title": "Troubleshooting",
+    "type": "domain_module",
+    "sequence": 20,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 3,
+    "learning_unit_ids": [
+      "LU-000085",
+      "LU-000087",
+      "LU-000086"
+    ],
+    "estimated_minutes": 200,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-021",
+    "title": "Best Practices",
+    "type": "domain_module",
+    "sequence": 21,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000089",
+      "LU-000088"
+    ],
+    "estimated_minutes": 140,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-022",
+    "title": "Customer Projects",
+    "type": "domain_module",
+    "sequence": 22,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 1,
+    "learning_unit_ids": [
+      "LU-000090"
+    ],
+    "estimated_minutes": 65,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-023",
+    "title": "Templates",
+    "type": "domain_module",
+    "sequence": 23,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000091",
+      "LU-000092"
+    ],
+    "estimated_minutes": 125,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-024",
+    "title": "Prompt Library",
+    "type": "domain_module",
+    "sequence": 24,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 5,
+    "learning_unit_ids": [
+      "LU-000094",
+      "LU-000093",
+      "LU-000097",
+      "LU-000095",
+      "LU-000096"
+    ],
+    "estimated_minutes": 325,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-025",
+    "title": "Academy",
+    "type": "domain_module",
+    "sequence": 25,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 4,
+    "learning_unit_ids": [
+      "LU-000105",
+      "LU-000102",
+      "LU-000104",
+      "LU-000103"
+    ],
+    "estimated_minutes": 260,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-026",
+    "title": "Marketing",
+    "type": "domain_module",
+    "sequence": 26,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 4,
+    "learning_unit_ids": [
+      "LU-000101",
+      "LU-000100",
+      "LU-000099",
+      "LU-000098"
+    ],
+    "estimated_minutes": 255,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-027",
+    "title": "GPT",
+    "type": "domain_module",
+    "sequence": 27,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 1,
+    "learning_unit_ids": [
+      "LU-000106"
+    ],
+    "estimated_minutes": 65,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-028",
+    "title": "NotebookLM",
+    "type": "domain_module",
+    "sequence": 28,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000107",
+      "LU-000108"
+    ],
+    "estimated_minutes": 125,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-029",
+    "title": "Mobile App",
+    "type": "domain_module",
+    "sequence": 29,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 2,
+    "learning_unit_ids": [
+      "LU-000110",
+      "LU-000109"
+    ],
+    "estimated_minutes": 130,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  },
+  {
+    "id": "MOD-LEARN-030",
+    "title": "Assets",
+    "type": "domain_module",
+    "sequence": 30,
+    "status": "CURRICULUM_DRAFT",
+    "article_count": 5,
+    "learning_unit_ids": [
+      "LU-000113",
+      "LU-000111",
+      "LU-000114",
+      "LU-000112",
+      "LU-000115"
+    ],
+    "estimated_minutes": 330,
+    "entry_requirements": [
+      "Conclusão dos fundamentos ou equivalência comprovada"
+    ]
+  }
+]

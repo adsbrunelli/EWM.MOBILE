@@ -1,0 +1,167 @@
+[
+  {
+    "id": "EPIC-01",
+    "name": "Platform Foundation",
+    "priority": "P0",
+    "outcomes": [
+      "repositório",
+      "CI/CD",
+      "ambientes",
+      "observabilidade",
+      "segredos"
+    ],
+    "acceptance": [
+      "deploy automatizado em DEV e QA",
+      "rollback testado",
+      "logs centralizados"
+    ]
+  },
+  {
+    "id": "EPIC-02",
+    "name": "Identity & RBAC",
+    "priority": "P0",
+    "outcomes": [
+      "login",
+      "papéis",
+      "permissões",
+      "auditoria"
+    ],
+    "acceptance": [
+      "Author não publica",
+      "Publisher publica",
+      "ações críticas auditadas"
+    ]
+  },
+  {
+    "id": "EPIC-03",
+    "name": "Content Migration & CMS",
+    "priority": "P0",
+    "outcomes": [
+      "importar 116 artigos",
+      "workflow",
+      "versionamento",
+      "preview"
+    ],
+    "acceptance": [
+      "116 artigos importados",
+      "histórico imutável",
+      "publicação bloqueada sem aprovação"
+    ]
+  },
+  {
+    "id": "EPIC-04",
+    "name": "Hybrid Search",
+    "priority": "P0",
+    "outcomes": [
+      "indexar 1.856 chunks",
+      "lexical",
+      "vetorial",
+      "filtros",
+      "reranking"
+    ],
+    "acceptance": [
+      "recall@10 medido",
+      "latência p95 definida",
+      "fontes retornadas"
+    ]
+  },
+  {
+    "id": "EPIC-05",
+    "name": "AI Assistant / GraphRAG",
+    "priority": "P0",
+    "outcomes": [
+      "RAG",
+      "citações",
+      "confiança",
+      "abstenção",
+      "feedback"
+    ],
+    "acceptance": [
+      "respostas citadas",
+      "sem evidência => abstenção",
+      "60 queries benchmark executadas"
+    ]
+  },
+  {
+    "id": "EPIC-06",
+    "name": "Learning Experience",
+    "priority": "P1",
+    "outcomes": [
+      "6 trilhas",
+      "116 unidades",
+      "progresso",
+      "flashcards"
+    ],
+    "acceptance": [
+      "matrícula",
+      "progresso persistido",
+      "revisão espaçada funcional"
+    ]
+  },
+  {
+    "id": "EPIC-07",
+    "name": "Formative Assessment",
+    "priority": "P1",
+    "outcomes": [
+      "avaliações formativas",
+      "tentativas",
+      "rubricas manuais"
+    ],
+    "acceptance": [
+      "não usar itens como certificação",
+      "resultados auditáveis",
+      "feedback ao aluno"
+    ]
+  },
+  {
+    "id": "EPIC-08",
+    "name": "Analytics MVP",
+    "priority": "P1",
+    "outcomes": [
+      "event catalog",
+      "dashboard básico",
+      "funil de aprendizagem",
+      "AI quality"
+    ],
+    "acceptance": [
+      "eventos validados",
+      "dashboard operacional",
+      "PII controlada"
+    ]
+  },
+  {
+    "id": "EPIC-09",
+    "name": "Publishing & Export",
+    "priority": "P1",
+    "outcomes": [
+      "Markdown",
+      "JSON",
+      "PDF-ready payload",
+      "Hotmart package",
+      "NotebookLM package"
+    ],
+    "acceptance": [
+      "mesma versão em todos os canais",
+      "changelog",
+      "manifesto de exportação"
+    ]
+  },
+  {
+    "id": "EPIC-10",
+    "name": "Security, LGPD & Resilience",
+    "priority": "P0",
+    "outcomes": [
+      "DPIA-lite",
+      "retenção",
+      "backup",
+      "restore",
+      "rate limits",
+      "WAF"
+    ],
+    "acceptance": [
+      "restore testado",
+      "dados sensíveis minimizados",
+      "pentest antes do PROD"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "program": "Jornada SAP EWM Academy",
+  "phase": "F5",
+  "stage": "F5-E5",
+  "name": "Enterprise Marketplace",
+  "release": "2.4.0",
+  "status": "ENTERPRISE_MARKETPLACE_ARCHITECTURE_READY",
+  "objective": "Create a governed digital marketplace for SAP EWM learning products, technical assets, labs, templates, certifications and enterprise bundles.",
+  "channels": [
+    "Web Portal",
+    "Mobile Apps",
+    "Partner Portal",
+    "API"
+  ],
+  "business_models": [
+    "subscription included",
+    "one-time purchase",
+    "enterprise licensing",
+    "bundles",
+    "partner revenue share"
+  ]
+}

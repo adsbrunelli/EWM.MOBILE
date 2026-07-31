@@ -1,0 +1,31 @@
+{
+  "onboarding": [
+    "identity verification",
+    "company verification",
+    "bank and tax data validation",
+    "terms acceptance",
+    "content policy acceptance",
+    "seller approval"
+  ],
+  "quality_gates": [
+    "technical accuracy",
+    "editorial quality",
+    "copyright and license",
+    "malware scan",
+    "metadata completeness",
+    "accessibility",
+    "version compatibility"
+  ],
+  "commission_models": [
+    "platform-owned: 100% platform revenue",
+    "partner product: configurable revenue share",
+    "affiliate attribution: configurable commission"
+  ],
+  "payout_controls": [
+    "settlement period",
+    "refund reserve",
+    "tax withholding",
+    "minimum payout threshold",
+    "reconciliation report"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "program": "Jornada SAP EWM Academy",
+  "phase": "F4",
+  "release": "1.0.0",
+  "generated_at": "2026-07-31",
+  "status": "IMPLEMENTATION_BASELINE_READY",
+  "source_assets": {
+    "articles": 116,
+    "retrieval_chunks": 1856,
+    "graph_edges": 1362,
+    "learning_units": 116,
+    "learning_paths": 6,
+    "certification_programs": 5
+  },
+  "implementation": {
+    "epics": 10,
+    "delivery_waves": 6,
+    "planned_sprints": 9,
+    "mvp_scope": [
+      "Admin CMS",
+      "Learner Web/PWA",
+      "Hybrid Search",
+      "RAG Assistant",
+      "Learning Progress",
+      "Formative Assessments",
+      "Analytics MVP",
+      "Publishing Exports"
+    ],
+    "deferred": [
+      "Live certification",
+      "Psychometric engine",
+      "Mobile native apps",
+      "Automated SAP source monitoring",
+      "Full multi-tenant marketplace"
+    ]
+  }
+}

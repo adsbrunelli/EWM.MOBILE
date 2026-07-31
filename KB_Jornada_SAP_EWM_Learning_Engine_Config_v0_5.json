@@ -1,0 +1,76 @@
+{
+  "engine_name": "Jornada SAP EWM Academy Learning Engine",
+  "version": "0.5.0",
+  "status": "LEARNING_ENGINE_BLUEPRINT_READY",
+  "language": "pt-BR",
+  "curriculum": {
+    "module_strategy": "domain_based",
+    "path_strategy": "role_based",
+    "content_source": "KB_Jornada_SAP_EWM_Articles_v0_4",
+    "publication_policy": "Only approved content may become learner-visible."
+  },
+  "progress_model": {
+    "unit_completion": [
+      "content_consumed",
+      "assessment_submitted",
+      "minimum_score_reached",
+      "laboratory_completed_when_applicable"
+    ],
+    "minimum_score": 80,
+    "attempt_limit": null,
+    "manual_validation_for_specialist_units": true
+  },
+  "spaced_repetition": {
+    "algorithm": "SM-2-compatible",
+    "initial_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30,
+      60
+    ],
+    "reset_on_incorrect_answer": true
+  },
+  "mastery_levels": [
+    {
+      "level": "Introdução",
+      "threshold": 0
+    },
+    {
+      "level": "Compreensão",
+      "threshold": 60
+    },
+    {
+      "level": "Aplicação",
+      "threshold": 75
+    },
+    {
+      "level": "Domínio",
+      "threshold": 85
+    },
+    {
+      "level": "Especialista",
+      "threshold": 95
+    }
+  ],
+  "certification_guardrails": {
+    "automatic_certification": false,
+    "requires_curated_answer_keys": true,
+    "requires_validated_labs": true,
+    "requires_technical_review": true,
+    "requires_identity_and_attempt_controls": true
+  },
+  "analytics_events": [
+    "unit_started",
+    "unit_completed",
+    "assessment_started",
+    "assessment_submitted",
+    "assessment_passed",
+    "assessment_failed",
+    "flashcard_reviewed",
+    "lab_started",
+    "lab_completed",
+    "path_completed"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "knowledge_base": "Jornada SAP EWM Academy",
+  "release": "0.1.0",
+  "release_date": "2026-07-31",
+  "status": "MINED_DRAFT",
+  "coverage": [
+    "Contexto atual do projeto",
+    "Resumos recuperados",
+    "File Library"
+  ],
+  "limitations": [
+    "Sem exportação integral de todos os transcripts",
+    "Customizing e casos de clientes não foram inventados",
+    "Revisão técnica obrigatória antes de publicação"
+  ],
+  "counts": {
+    "articles": 116,
+    "concepts": 507,
+    "flows": 116,
+    "laboratories": 116,
+    "exercises": 464,
+    "faqs": 232,
+    "technical_case_studies": 14,
+    "customer_named_case_studies": 0,
+    "diagram_suggestions": 116,
+    "prompts": 5,
+    "relationships": 289
+  },
+  "domains": {
+    "Academy": 4,
+    "Assets": 5,
+    "Automation": 1,
+    "Best Practices": 2,
+    "Customer Projects": 1,
+    "Development": 3,
+    "Fundamentos": 5,
+    "GPT": 1,
+    "Glossary": 1,
+    "Governança": 4,
+    "Inbound": 2,
+    "Integration": 5,
+    "Internal Warehouse": 13,
+    "Labor Management": 1,
+    "MFS": 8,
+    "Marketing": 4,
+    "Master Data": 7,
+    "Mobile App": 2,
+    "NotebookLM": 2,
+    "Outbound": 2,
+    "Performance": 6,
+    "Physical Inventory": 2,
+    "Production Integration": 10,
+    "Prompt Library": 5,
+    "Quality Management": 5,
+    "RF": 2,
+    "Templates": 2,
+    "Transportation": 7,
+    "Troubleshooting": 3,
+    "Yard Management": 1
+  }
+}

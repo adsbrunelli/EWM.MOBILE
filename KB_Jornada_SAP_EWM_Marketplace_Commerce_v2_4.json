@@ -1,0 +1,32 @@
+{
+  "checkout_flow": [
+    "product selection",
+    "eligibility validation",
+    "pricing calculation",
+    "coupon and contract rule",
+    "tax calculation",
+    "payment authorization",
+    "order creation",
+    "entitlement grant",
+    "invoice or receipt",
+    "event emission"
+  ],
+  "payment_models": [
+    "credit card",
+    "Pix",
+    "invoice/boleto",
+    "enterprise purchase order",
+    "subscription"
+  ],
+  "refund_policy": {
+    "default": "configurable by jurisdiction and product class",
+    "digital_access_revocation": true,
+    "audit_required": true
+  },
+  "billing_dependencies": [
+    "Billing Service",
+    "Tax Service",
+    "Payment Provider",
+    "Invoice Service"
+  ]
+}

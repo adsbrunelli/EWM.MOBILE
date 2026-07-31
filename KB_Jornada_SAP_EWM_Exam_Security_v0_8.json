@@ -1,0 +1,34 @@
+{
+  "content_controls": [
+    "restricted_authoring_access",
+    "item_bank_encryption_at_rest",
+    "watermarked_exam_sessions",
+    "item_rotation",
+    "exposure_monitoring",
+    "versioned_exam_forms"
+  ],
+  "candidate_controls": [
+    "identity_verification",
+    "secure_browser_or_supervised_delivery",
+    "session_recording_when_legally_permitted",
+    "copy_paste_restriction",
+    "anomaly_detection"
+  ],
+  "privacy": {
+    "lgpd_required": true,
+    "data_minimization": true,
+    "retention_policy_required": true,
+    "candidate_consent_required": true
+  },
+  "incident_response": {
+    "severity_levels": [
+      "LOW",
+      "MEDIUM",
+      "HIGH",
+      "CRITICAL"
+    ],
+    "suspend_compromised_forms": true,
+    "invalidate_exposed_items": true,
+    "audit_trail_required": true
+  }
+}

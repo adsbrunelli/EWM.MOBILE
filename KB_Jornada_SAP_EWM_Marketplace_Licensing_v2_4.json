@@ -1,0 +1,24 @@
+{
+  "license_types": [
+    "individual perpetual",
+    "individual time-limited",
+    "named-user subscription",
+    "concurrent enterprise",
+    "seat package",
+    "tenant-wide",
+    "partner resale"
+  ],
+  "entitlement_states": [
+    "pending",
+    "active",
+    "suspended",
+    "expired",
+    "revoked"
+  ],
+  "assignment_rules": [
+    "individual entitlements bind to user_id",
+    "enterprise seats bind to tenant_id and can be assigned by Buyer Admin",
+    "content access always checks tenant, user, product and entitlement state",
+    "offline content inherits entitlement expiration"
+  ]
+}

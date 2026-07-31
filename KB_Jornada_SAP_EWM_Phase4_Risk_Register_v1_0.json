@@ -1,0 +1,32 @@
+[
+  {
+    "risk": "Conteúdo não aprovado alimentar o GPT",
+    "severity": "CRITICAL",
+    "mitigation": "filtro por status e release em todas as consultas"
+  },
+  {
+    "risk": "Baixa qualidade de embeddings ou reranking",
+    "severity": "HIGH",
+    "mitigation": "benchmark, avaliação humana e versionamento do índice"
+  },
+  {
+    "risk": "Gabaritos ainda não curados",
+    "severity": "HIGH",
+    "mitigation": "usar somente avaliações formativas e bloquear certificação"
+  },
+  {
+    "risk": "Escopo excessivo no primeiro release",
+    "severity": "HIGH",
+    "mitigation": "vertical slice e postergar mobile/certificação/evolution automation"
+  },
+  {
+    "risk": "Exposição de dados pessoais",
+    "severity": "HIGH",
+    "mitigation": "minimização, consentimento, RBAC, retenção e auditoria"
+  },
+  {
+    "risk": "Dependência de fornecedor de IA",
+    "severity": "MEDIUM",
+    "mitigation": "adapter de provider e testes de portabilidade"
+  }
+]

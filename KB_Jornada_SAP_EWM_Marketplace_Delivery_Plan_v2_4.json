@@ -1,0 +1,76 @@
+[
+  {
+    "wave": "MK0",
+    "name": "Domain Foundation",
+    "sprints": 1,
+    "outputs": [
+      "catalog schema",
+      "taxonomy",
+      "SKU",
+      "status model"
+    ]
+  },
+  {
+    "wave": "MK1",
+    "name": "Seller and Governance",
+    "sprints": 2,
+    "outputs": [
+      "seller onboarding",
+      "submission",
+      "review gates"
+    ]
+  },
+  {
+    "wave": "MK2",
+    "name": "Discovery",
+    "sprints": 1,
+    "outputs": [
+      "catalog UI",
+      "search",
+      "filters",
+      "recommendations"
+    ]
+  },
+  {
+    "wave": "MK3",
+    "name": "Commerce Core",
+    "sprints": 2,
+    "outputs": [
+      "cart",
+      "checkout",
+      "orders",
+      "payment integration"
+    ]
+  },
+  {
+    "wave": "MK4",
+    "name": "Entitlements and Enterprise",
+    "sprints": 2,
+    "outputs": [
+      "access grants",
+      "seat pools",
+      "assignment"
+    ]
+  },
+  {
+    "wave": "MK5",
+    "name": "Finance and Trust",
+    "sprints": 1,
+    "outputs": [
+      "refunds",
+      "commissions",
+      "settlements",
+      "fraud controls"
+    ]
+  },
+  {
+    "wave": "MK6",
+    "name": "Analytics and Launch",
+    "sprints": 1,
+    "outputs": [
+      "dashboards",
+      "load tests",
+      "launch readiness"
+    ]
+  }
+]

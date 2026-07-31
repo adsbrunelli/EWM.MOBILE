@@ -1,0 +1,43 @@
+{
+  "product_types": [
+    "Course",
+    "Learning Path",
+    "Practical Lab",
+    "Template",
+    "Prompt Pack",
+    "Technical Document",
+    "Assessment Pack",
+    "Certification Voucher",
+    "Corporate Bundle",
+    "Consulting Add-on"
+  ],
+  "product_attributes": [
+    "product_id",
+    "tenant_id",
+    "seller_id",
+    "sku",
+    "title",
+    "description",
+    "category",
+    "sap_version",
+    "difficulty",
+    "language",
+    "license_type",
+    "price",
+    "currency",
+    "tax_class",
+    "status",
+    "visibility",
+    "release_version",
+    "created_at",
+    "published_at"
+  ],
+  "statuses": [
+    "draft",
+    "review",
+    "approved",
+    "published",
+    "suspended",
+    "retired"
+  ]
+}

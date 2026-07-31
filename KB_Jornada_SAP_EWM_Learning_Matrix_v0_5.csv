@@ -1,0 +1,117 @@
+learning_unit_id,article_id,domain,title,level,estimated_minutes,assessment_count,flashcard_count,source_validation_status,learning_readiness,publication_allowed
+LU-000002,KB-EWM-000002,Governança,Ciclo de Vida e Status dos Artigos,Especialista,85,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000001,KB-EWM-000001,Governança,Governança da Base de Conhecimento,Especialista,85,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000003,KB-EWM-000003,Governança,"Taxonomia, IDs e Nomenclatura Oficial",Especialista,85,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000004,KB-EWM-000004,Governança,"Versionamento, Proveniência e Auditoria",Especialista,85,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000006,KB-EWM-000006,Fundamentos,Introdução ao SAP EWM,Fundacional,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000007,KB-EWM-000007,Fundamentos,Migration from LE-WM to SAP EWM,Fundacional,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000008,KB-EWM-000008,Fundamentos,Warehouse Structure,Fundacional,70,4,10,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000005,KB-EWM-000005,Fundamentos,Embedded EWM e Decentralized EWM,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000009,KB-EWM-000009,Fundamentos,"Warehouse Number, Storage Type, Storage Section e Storage Bin",Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000116,KB-EWM-000116,Glossary,Glossário Central SAP EWM da Academy,Intermediário,75,4,14,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000011,KB-EWM-000011,Master Data,Business Partner e Locations,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000016,KB-EWM-000016,Master Data,Catch Weight,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000014,KB-EWM-000014,Master Data,Master Data,Intermediário,65,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000012,KB-EWM-000012,Master Data,Packaging Specification,Intermediário,60,4,6,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000015,KB-EWM-000015,Master Data,Single Stock Unit of Measure,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000013,KB-EWM-000013,Master Data,"Unidades de Medida, Storage UoM e Catch Weight",Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000010,KB-EWM-000010,Master Data,Warehouse Product e Product Master,Intermediário,60,4,6,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000017,KB-EWM-000017,Inbound,Delivery Processing,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000018,KB-EWM-000018,Inbound,Goods Receipt,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000019,KB-EWM-000019,Internal Warehouse,Cross-Docking,Intermediário,60,4,6,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000026,KB-EWM-000026,Internal Warehouse,Handling Unit Management,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000029,KB-EWM-000029,Internal Warehouse,Layout-Oriented Storage Control,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000028,KB-EWM-000028,Internal Warehouse,Process-Oriented Storage Control,Intermediário,60,4,6,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000025,KB-EWM-000025,Internal Warehouse,Putaway and Stock Removal Strategies,Intermediário,70,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000022,KB-EWM-000022,Internal Warehouse,Resource Management,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000020,KB-EWM-000020,Internal Warehouse,Slotting and Rearrangement,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000027,KB-EWM-000027,Internal Warehouse,Stock Identification,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000021,KB-EWM-000021,Internal Warehouse,Value-Added Services,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000024,KB-EWM-000024,Internal Warehouse,Warehouse Order Creation,Intermediário,70,4,9,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000030,KB-EWM-000030,Internal Warehouse,Warehouse Order Creation Rule,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000023,KB-EWM-000023,Internal Warehouse,Warehouse Task,Intermediário,70,4,9,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000031,KB-EWM-000031,Internal Warehouse,Warehouse Task de Produto e Warehouse Task de HU,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000032,KB-EWM-000032,Outbound,Goods Issue,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000033,KB-EWM-000033,Outbound,Wave Management,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000035,KB-EWM-000035,Physical Inventory,PI Progress e Controle de Completude,Intermediário,60,4,6,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000034,KB-EWM-000034,Physical Inventory,Physical Inventory,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000037,KB-EWM-000037,Production Integration,Advanced Production Integration,Intermediário,70,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000042,KB-EWM-000042,Production Integration,Goods Distribution with Distribution Equipment,Intermediário,70,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000036,KB-EWM-000036,Production Integration,Integration with Production,Intermediário,70,4,9,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000038,KB-EWM-000038,Production Integration,Integration with Repetitive Manufacturing,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000041,KB-EWM-000041,Production Integration,Just-in-Time,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000045,KB-EWM-000045,Production Integration,MES-Driven Staging,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000039,KB-EWM-000039,Production Integration,Plant Maintenance Supply,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000044,KB-EWM-000044,Production Integration,Production Material Request,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000043,KB-EWM-000043,Production Integration,Production Supply Area e Material Staging,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000040,KB-EWM-000040,Production Integration,Work-in-Process Management,Intermediário,70,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000048,KB-EWM-000048,Quality Management,Batch Management,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000050,KB-EWM-000050,Quality Management,Inspection Document e Decisão de Uso,Intermediário,60,4,6,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000049,KB-EWM-000049,Quality Management,Integração SAP EWM com QM e QIE,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000047,KB-EWM-000047,Quality Management,Quality Management,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000046,KB-EWM-000046,Quality Management,Serial Number,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000052,KB-EWM-000052,Transportation,Advanced Shipping and Receiving,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000054,KB-EWM-000054,Transportation,SAP Dock Appointment Scheduling,Intermediário,70,4,9,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000051,KB-EWM-000051,Transportation,Shipping and Receiving,Intermediário,65,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000055,KB-EWM-000055,Transportation,TM-EWM Integration,Intermediário,70,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000057,KB-EWM-000057,Transportation,"Time Slots, Capacidade e Loading Appointments",Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000053,KB-EWM-000053,Transportation,Transit Warehousing,Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000056,KB-EWM-000056,Transportation,"Transportation Unit, Door e Staging Area",Intermediário,65,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000058,KB-EWM-000058,Yard Management,Yard Management no SAP EWM,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000059,KB-EWM-000059,Labor Management,Labor Management,Intermediário,70,4,8,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000069,KB-EWM-000069,RF,"Arquitetura RF, Menus, Logical Transactions e Screens",Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000068,KB-EWM-000068,RF,Radio Frequency Framework,Intermediário,70,4,9,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000067,KB-EWM-000067,MFS,Material Flow System,Intermediário,70,4,10,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000064,KB-EWM-000064,MFS,ASRS e Task Interleaving,Especialista,85,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000060,KB-EWM-000060,MFS,"Arquitetura EWM Core, MFS, PLC e Hardware",Especialista,90,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000061,KB-EWM-000061,MFS,"Communication Points, Channels, Queues e Telegramas",Especialista,90,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000062,KB-EWM-000062,MFS,Identification Point no SAP EWM MFS,Especialista,85,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000063,KB-EWM-000063,MFS,LOSC e Case Conveyor Routing em MFS,Especialista,85,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000066,KB-EWM-000066,MFS,"Monitoramento, Simulação e Emulação MFS",Especialista,85,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000065,KB-EWM-000065,MFS,Multi-Depth Storage e Rearrangement de HUs,Especialista,85,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000070,KB-EWM-000070,Automation,RFID,Intermediário,70,4,9,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000075,KB-EWM-000075,Integration,ERP x EWM Basis Linkage,Intermediário,65,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000076,KB-EWM-000076,Integration,MES-EWM Integration,Intermediário,70,4,9,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000077,KB-EWM-000077,Integration,Interfaces de Advanced Production Integration,Especialista,85,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000078,KB-EWM-000078,Integration,WIP Enterprise Services,Especialista,85,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000074,KB-EWM-000074,Integration,"qRFC, IDoc, SOAP e APIs na Integração EWM",Especialista,90,4,9,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000073,KB-EWM-000073,Development,APIs in SAP EWM,Intermediário,70,4,10,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000071,KB-EWM-000071,Development,BAdIs e Extensibilidade SAP EWM,Especialista,85,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000072,KB-EWM-000072,Development,Post Processing Framework no SAP EWM,Especialista,85,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000083,KB-EWM-000083,Performance,"Extract Time, Setup Time, Route Time e Latest Start Date",Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000082,KB-EWM-000082,Performance,Measurement Services e KPIs de Armazém,Intermediário,65,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000079,KB-EWM-000079,Performance,Travel Distance Calculation,Intermediário,70,4,10,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000080,KB-EWM-000080,Performance,Warehouse Analytics,Intermediário,70,4,9,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000081,KB-EWM-000081,Performance,Warehouse Billing,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000084,KB-EWM-000084,Performance,"Warehouse Monitor, Analytics e Gestão de Exceções",Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000085,KB-EWM-000085,Troubleshooting,Forward Error Handling,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000087,KB-EWM-000087,Troubleshooting,Método de Troubleshooting SAP EWM,Intermediário,70,4,8,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000086,KB-EWM-000086,Troubleshooting,Warehouse Monitoring,Intermediário,65,4,7,DOMAIN_SOURCE_ONLY,REVIEW_REQUIRED,False
+LU-000089,KB-EWM-000089,Best Practices,"Ciclo de Projeto, Cutover e Hypercare",Intermediário,70,4,9,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000088,KB-EWM-000088,Best Practices,Método de Solution Design SAP EWM,Intermediário,70,4,7,SOURCE_MATCHED,READY_FOR_PILOT,False
+LU-000090,KB-EWM-000090,Customer Projects,Protocolo para Estudos de Caso de Clientes,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000091,KB-EWM-000091,Templates,Template Oficial de Artigo da Knowledge Base,Intermediário,60,4,6,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000092,KB-EWM-000092,Templates,Template Oficial de Laboratório SAP EWM,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000094,KB-EWM-000094,Prompt Library,Prompt Claude para Site da Jornada,Intermediário,70,4,8,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000093,KB-EWM-000093,Prompt Library,Prompt Mestre de Mineração da Knowledge Base,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000097,KB-EWM-000097,Prompt Library,Prompt Runway para Animação 3D do SAPITO,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000095,KB-EWM-000095,Prompt Library,Prompt de Identidade Visual e Categorias,Intermediário,60,4,6,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000096,KB-EWM-000096,Prompt Library,Prompt de Transição Real para Wireframe 3D,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000105,KB-EWM-000105,Academy,Boas-Vindas à Jornada SAP EWM 2026,Fundacional,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000102,KB-EWM-000102,Academy,Arquitetura Curricular da Jornada SAP EWM Academy,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000104,KB-EWM-000104,Academy,Padrão Hotmart para Módulos e Aulas,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000103,KB-EWM-000103,Academy,Regras de Progressão e Recomendação de Módulos,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000101,KB-EWM-000101,Marketing,Arquitetura de Preços e Categorias Comerciais,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000100,KB-EWM-000100,Marketing,"FAQ, Disclaimers e Regras Comerciais",Intermediário,60,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000099,KB-EWM-000099,Marketing,"Landing Page, Funil e Lista de Espera",Intermediário,65,4,8,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000098,KB-EWM-000098,Marketing,Posicionamento e Público-Alvo da Academy,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000106,KB-EWM-000106,GPT,Assistente GPT da Jornada SAP EWM Academy,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000107,KB-EWM-000107,NotebookLM,Padrão de Fonte para NotebookLM,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000108,KB-EWM-000108,NotebookLM,"Roteiros de Áudio, Podcast e Oratória",Intermediário,60,4,6,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000110,KB-EWM-000110,Mobile App,Arquitetura de Conteúdo para Mobile,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000109,KB-EWM-000109,Mobile App,Design System do Aplicativo Mobile,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000113,KB-EWM-000113,Assets,"Dimensões de Capas, Thumbnails e Avatares",Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000111,KB-EWM-000111,Assets,Identidade Visual da Jornada SAP EWM Academy,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000114,KB-EWM-000114,Assets,Padrão Visual de Módulos e Thumbnails,Intermediário,60,4,6,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000112,KB-EWM-000112,Assets,Paleta de Cores e Tipografia,Intermediário,75,4,12,NOT_APPLICABLE,REVIEW_REQUIRED,False
+LU-000115,KB-EWM-000115,Assets,Wireframe 3D Fluorescente SAP EWM,Intermediário,65,4,7,NOT_APPLICABLE,REVIEW_REQUIRED,False

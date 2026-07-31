@@ -1,0 +1,14 @@
+[
+  "All environments are provisioned through version-controlled infrastructure as code.",
+  "Production artifacts are immutable, signed and traceable to source commits.",
+  "CI pipelines execute testing, security scanning, SBOM generation and artifact publication.",
+  "GitOps controls production deployment and supports audited rollback.",
+  "Kubernetes workloads enforce least privilege, network policies and resource limits.",
+  "Logs, metrics and traces cover all critical services and user journeys.",
+  "SLOs, alerts, runbooks and on-call responsibilities are operational.",
+  "Backups are encrypted and restore tests meet the defined RPO and RTO.",
+  "Disaster recovery procedures are exercised and documented.",
+  "Cloud costs are attributable by tenant, environment and service.",
+  "No production secret is stored in source code or pipeline logs.",
+  "Go-live approval requires evidence from security, performance and recovery tests."
+]

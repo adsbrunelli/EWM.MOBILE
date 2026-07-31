@@ -1,0 +1,22 @@
+{
+  "controls": [
+    "OIDC authentication",
+    "tenant-aware authorization",
+    "PCI scope minimized through tokenized providers",
+    "signed download URLs",
+    "malware scanning",
+    "content watermarking where applicable",
+    "fraud detection",
+    "rate limiting",
+    "audit trail",
+    "LGPD consent and retention"
+  ],
+  "fraud_signals": [
+    "payment velocity",
+    "account sharing",
+    "unusual download volume",
+    "geo anomaly",
+    "coupon abuse",
+    "chargeback history"
+  ]
+}

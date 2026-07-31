@@ -1,0 +1,437 @@
+[
+  {
+    "id": "BLUEPRINT-57AEFCFFC0",
+    "certification_id": "CERT-EWM-FOUNDATION",
+    "version": "1.0-draft",
+    "status": "BLUEPRINT_DRAFT",
+    "domains": [
+      {
+        "domain": "Fundamentos",
+        "weight_percent": 13.8,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Glossary",
+        "weight_percent": 12.0,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Master Data",
+        "weight_percent": 13.8,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Inbound",
+        "weight_percent": 16.2,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Internal Warehouse",
+        "weight_percent": 16.2,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Outbound",
+        "weight_percent": 16.2,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Physical Inventory",
+        "weight_percent": 11.8,
+        "minimum_domain_score": 65,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      }
+    ],
+    "cognitive_distribution": {
+      "remember_understand": 25,
+      "apply_analyze": 60,
+      "evaluate_create": 15
+    },
+    "item_formats": {
+      "single_choice": 40,
+      "multiple_response": 20,
+      "scenario_based": 25,
+      "constructed_response": 15
+    },
+    "randomization_required": true,
+    "minimum_pool_multiplier": 4
+  },
+  {
+    "id": "BLUEPRINT-A58D731B0D",
+    "certification_id": "CERT-EWM-FUNCTIONAL",
+    "version": "1.0-draft",
+    "status": "BLUEPRINT_DRAFT",
+    "domains": [
+      {
+        "domain": "Fundamentos",
+        "weight_percent": 8.4,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Master Data",
+        "weight_percent": 8.4,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Inbound",
+        "weight_percent": 9.9,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Internal Warehouse",
+        "weight_percent": 9.9,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Outbound",
+        "weight_percent": 9.9,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Physical Inventory",
+        "weight_percent": 7.3,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Production Integration",
+        "weight_percent": 9.9,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Quality Management",
+        "weight_percent": 7.3,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Transportation",
+        "weight_percent": 7.3,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Yard Management",
+        "weight_percent": 7.3,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Labor Management",
+        "weight_percent": 7.3,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "RF",
+        "weight_percent": 7.1,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      }
+    ],
+    "cognitive_distribution": {
+      "remember_understand": 15,
+      "apply_analyze": 60,
+      "evaluate_create": 30
+    },
+    "item_formats": {
+      "single_choice": 40,
+      "multiple_response": 20,
+      "scenario_based": 25,
+      "constructed_response": 15
+    },
+    "randomization_required": true,
+    "minimum_pool_multiplier": 4
+  },
+  {
+    "id": "BLUEPRINT-2F9F592DEE",
+    "certification_id": "CERT-EWM-ARCHITECT",
+    "version": "1.0-draft",
+    "status": "BLUEPRINT_DRAFT",
+    "domains": [
+      {
+        "domain": "Fundamentos",
+        "weight_percent": 5.4,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Master Data",
+        "weight_percent": 5.4,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Inbound",
+        "weight_percent": 6.3,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Internal Warehouse",
+        "weight_percent": 6.3,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Outbound",
+        "weight_percent": 6.3,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Production Integration",
+        "weight_percent": 6.3,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Quality Management",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Transportation",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Yard Management",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Labor Management",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "RF",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "MFS",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Automation",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Integration",
+        "weight_percent": 5.4,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Development",
+        "weight_percent": 5.4,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Performance",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Troubleshooting",
+        "weight_percent": 6.3,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Best Practices",
+        "weight_percent": 4.7,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Customer Projects",
+        "weight_percent": 4.6,
+        "minimum_domain_score": 75,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      }
+    ],
+    "cognitive_distribution": {
+      "remember_understand": 15,
+      "apply_analyze": 55,
+      "evaluate_create": 30
+    },
+    "item_formats": {
+      "single_choice": 40,
+      "multiple_response": 20,
+      "scenario_based": 25,
+      "constructed_response": 15
+    },
+    "randomization_required": true,
+    "minimum_pool_multiplier": 4
+  },
+  {
+    "id": "BLUEPRINT-6CE9035B27",
+    "certification_id": "CERT-EWM-TECHNICAL",
+    "version": "1.0-draft",
+    "status": "BLUEPRINT_DRAFT",
+    "domains": [
+      {
+        "domain": "Fundamentos",
+        "weight_percent": 14.7,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Integration",
+        "weight_percent": 14.7,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Development",
+        "weight_percent": 14.7,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Automation",
+        "weight_percent": 12.8,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "MFS",
+        "weight_percent": 12.8,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Performance",
+        "weight_percent": 12.8,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Troubleshooting",
+        "weight_percent": 17.5,
+        "minimum_domain_score": 72,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      }
+    ],
+    "cognitive_distribution": {
+      "remember_understand": 15,
+      "apply_analyze": 55,
+      "evaluate_create": 30
+    },
+    "item_formats": {
+      "single_choice": 40,
+      "multiple_response": 20,
+      "scenario_based": 25,
+      "constructed_response": 15
+    },
+    "randomization_required": true,
+    "minimum_pool_multiplier": 4
+  },
+  {
+    "id": "BLUEPRINT-7040D5D900",
+    "certification_id": "CERT-EWM-OPERATIONS",
+    "version": "1.0-draft",
+    "status": "BLUEPRINT_DRAFT",
+    "domains": [
+      {
+        "domain": "Fundamentos",
+        "weight_percent": 9.8,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Master Data",
+        "weight_percent": 9.8,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Inbound",
+        "weight_percent": 11.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Internal Warehouse",
+        "weight_percent": 11.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Outbound",
+        "weight_percent": 11.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "RF",
+        "weight_percent": 8.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Performance",
+        "weight_percent": 8.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Troubleshooting",
+        "weight_percent": 11.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Best Practices",
+        "weight_percent": 8.5,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      },
+      {
+        "domain": "Customer Projects",
+        "weight_percent": 8.9,
+        "minimum_domain_score": 70,
+        "item_pool_status": "INSUFFICIENT_CURATED_ITEMS"
+      }
+    ],
+    "cognitive_distribution": {
+      "remember_understand": 15,
+      "apply_analyze": 60,
+      "evaluate_create": 30
+    },
+    "item_formats": {
+      "single_choice": 40,
+      "multiple_response": 20,
+      "scenario_based": 25,
+      "constructed_response": 15
+    },
+    "randomization_required": true,
+    "minimum_pool_multiplier": 4
+  }
+]

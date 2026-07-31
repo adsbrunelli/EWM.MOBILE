@@ -1,0 +1,61 @@
+{
+  "principles": [
+    "mobile-first",
+    "high readability",
+    "consistent with Jornada SAP EWM Academy identity",
+    "accessible",
+    "minimal cognitive load",
+    "clear technical hierarchy"
+  ],
+  "component_groups": {
+    "navigation": [
+      "bottom navigation",
+      "app bar",
+      "breadcrumbs",
+      "tabs"
+    ],
+    "content": [
+      "course card",
+      "module card",
+      "lesson card",
+      "article card",
+      "SAP object card"
+    ],
+    "learning": [
+      "progress ring",
+      "completion badge",
+      "quiz card",
+      "flashcard",
+      "lab checklist"
+    ],
+    "feedback": [
+      "success banner",
+      "warning banner",
+      "error state",
+      "empty state",
+      "skeleton"
+    ],
+    "ai": [
+      "assistant message",
+      "citation chip",
+      "source card",
+      "confidence indicator",
+      "fallback state"
+    ],
+    "forms": [
+      "text field",
+      "select",
+      "checkbox",
+      "radio",
+      "date picker",
+      "file uploader"
+    ]
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA",
+    "minimum_touch_target_dp": 44,
+    "dynamic_type": true,
+    "screen_reader": true,
+    "contrast_validation": true
+  }
+}

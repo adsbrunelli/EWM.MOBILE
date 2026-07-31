@@ -1,0 +1,34 @@
+{
+  "roles": [
+    "Certification Program Owner",
+    "SAP EWM Subject Matter Expert",
+    "Assessment Designer",
+    "Psychometric Reviewer",
+    "Practical Lab Reviewer",
+    "Exam Security Officer",
+    "Credential Administrator",
+    "Appeals Committee"
+  ],
+  "approval_gates": [
+    "content_technical_approval",
+    "blueprint_approval",
+    "item_answer_key_approval",
+    "rubric_approval",
+    "bias_and_accessibility_review",
+    "pilot_exam",
+    "psychometric_analysis",
+    "security_signoff",
+    "publication_authorization"
+  ],
+  "appeals": {
+    "submission_window_days": 10,
+    "independent_review_required": true,
+    "response_sla_business_days": 15,
+    "score_change_audited": true
+  },
+  "change_control": {
+    "major_version_when_blueprint_changes": true,
+    "minor_version_when_items_rotate": true,
+    "emergency_withdrawal_supported": true
+  }
+}

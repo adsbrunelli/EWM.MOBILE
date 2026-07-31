@@ -1,0 +1,15 @@
+{
+  "phase": "F4",
+  "name": "MVP Implementation & Production Readiness",
+  "release": "1.0.0",
+  "status": "IMPLEMENTATION_BASELINE_READY",
+  "objective": "Implementar o primeiro produto operacional da Jornada SAP EWM Academy, integrando conteúdo governado, busca híbrida, assistente RAG, aprendizagem, telemetria e administração.",
+  "scope_strategy": "vertical_slice",
+  "delivery_principles": [
+    "Entregar um núcleo utilizável antes de ampliar funcionalidades.",
+    "Não publicar conteúdo não aprovado.",
+    "Não habilitar certificação real antes dos gates técnicos e psicométricos.",
+    "Manter rastreabilidade entre fonte, chunk, resposta, unidade e release.",
+    "Automatizar testes, migrações, observabilidade e rollback."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "availability_target": "99.5% MVP; 99.9% após estabilização",
+  "performance": {
+    "content_api_p95_ms": 500,
+    "search_p95_ms": 1500,
+    "assistant_p95_seconds": 12
+  },
+  "security": [
+    "TLS 1.2+",
+    "criptografia em repouso",
+    "RBAC least privilege",
+    "MFA para administradores",
+    "OWASP ASVS baseline",
+    "rate limiting",
+    "audit logs imutáveis"
+  ],
+  "data": [
+    "backup diário",
+    "RPO 24h no MVP",
+    "RTO 4h no MVP",
+    "retenção configurável",
+    "exportação e exclusão LGPD"
+  ],
+  "quality": [
+    "testes unitários e integração",
+    "contract tests",
+    "migration tests",
+    "RAG evaluation regression",
+    "accessibility WCAG 2.2 AA target"
+  ]
+}

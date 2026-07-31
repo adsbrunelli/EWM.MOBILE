@@ -1,0 +1,62 @@
+[
+  {
+    "event": "CERTIFICATION_ELIGIBILITY_CHECKED",
+    "pii": true
+  },
+  {
+    "event": "CERTIFICATION_REGISTERED",
+    "pii": true
+  },
+  {
+    "event": "EXAM_SESSION_STARTED",
+    "pii": true
+  },
+  {
+    "event": "EXAM_ITEM_PRESENTED",
+    "pii": false
+  },
+  {
+    "event": "EXAM_ITEM_ANSWERED",
+    "pii": true
+  },
+  {
+    "event": "EXAM_SESSION_SUBMITTED",
+    "pii": true
+  },
+  {
+    "event": "EXAM_SCORE_CALCULATED",
+    "pii": true
+  },
+  {
+    "event": "PRACTICAL_LAB_SUBMITTED",
+    "pii": true
+  },
+  {
+    "event": "PRACTICAL_LAB_REVIEWED",
+    "pii": true
+  },
+  {
+    "event": "CERTIFICATION_AWARDED",
+    "pii": true
+  },
+  {
+    "event": "CREDENTIAL_VERIFIED",
+    "pii": false
+  },
+  {
+    "event": "CREDENTIAL_REVOKED",
+    "pii": true
+  },
+  {
+    "event": "APPEAL_SUBMITTED",
+    "pii": true
+  },
+  {
+    "event": "APPEAL_DECIDED",
+    "pii": true
+  },
+  {
+    "event": "RECERTIFICATION_COMPLETED",
+    "pii": true
+  }
+]

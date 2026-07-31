@@ -1,0 +1,82 @@
+[
+  {
+    "wave": "DO0",
+    "name": "Landing Zone and Governance",
+    "sprints": 1,
+    "outputs": [
+      "accounts",
+      "network baseline",
+      "IAM",
+      "repositories"
+    ]
+  },
+  {
+    "wave": "DO1",
+    "name": "CI and Supply Chain Security",
+    "sprints": 2,
+    "outputs": [
+      "CI",
+      "scans",
+      "SBOM",
+      "signing",
+      "registry"
+    ]
+  },
+  {
+    "wave": "DO2",
+    "name": "IaC and Kubernetes",
+    "sprints": 2,
+    "outputs": [
+      "Terraform",
+      "clusters",
+      "namespaces",
+      "ingress",
+      "autoscaling"
+    ]
+  },
+  {
+    "wave": "DO3",
+    "name": "GitOps and Release",
+    "sprints": 1,
+    "outputs": [
+      "Argo CD",
+      "promotion",
+      "rollback",
+      "feature flags"
+    ]
+  },
+  {
+    "wave": "DO4",
+    "name": "Observability and SRE",
+    "sprints": 2,
+    "outputs": [
+      "telemetry",
+      "dashboards",
+      "alerts",
+      "SLOs",
+      "runbooks"
+    ]
+  },
+  {
+    "wave": "DO5",
+    "name": "Backup, DR and Security Ops",
+    "sprints": 1,
+    "outputs": [
+      "backups",
+      "restore tests",
+      "DR",
+      "incident playbooks"
+    ]
+  },
+  {
+    "wave": "DO6",
+    "name": "FinOps and Production Readiness",
+    "sprints": 1,
+    "outputs": [
+      "budgets",
+      "cost allocation",
+      "load tests",
+      "go-live review"
+    ]
+  }
+]

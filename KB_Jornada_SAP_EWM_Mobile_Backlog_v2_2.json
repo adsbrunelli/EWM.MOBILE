@@ -1,0 +1,62 @@
+[
+  {
+    "epic": "Mobile Foundation",
+    "story": "Create Flutter workspace and environment flavors",
+    "priority": "P0"
+  },
+  {
+    "epic": "Identity",
+    "story": "Implement OIDC login, MFA and secure session storage",
+    "priority": "P0"
+  },
+  {
+    "epic": "Navigation",
+    "story": "Implement tab navigation and deep links",
+    "priority": "P0"
+  },
+  {
+    "epic": "Learning",
+    "story": "Implement course, path and lesson experiences",
+    "priority": "P0"
+  },
+  {
+    "epic": "Content",
+    "story": "Implement article reader and downloadable content",
+    "priority": "P0"
+  },
+  {
+    "epic": "AI",
+    "story": "Implement contextual assistant with citations",
+    "priority": "P0"
+  },
+  {
+    "epic": "Offline",
+    "story": "Implement encrypted cache and incremental sync",
+    "priority": "P0"
+  },
+  {
+    "epic": "Assessment",
+    "story": "Implement formative quizzes and result feedback",
+    "priority": "P1"
+  },
+  {
+    "epic": "Engagement",
+    "story": "Implement flashcards, reminders and push notifications",
+    "priority": "P1"
+  },
+  {
+    "epic": "Analytics",
+    "story": "Instrument product and learning events",
+    "priority": "P1"
+  },
+  {
+    "epic": "Quality",
+    "story": "Implement automated tests, crash reporting and release gates",
+    "priority": "P0"
+  },
+  {
+    "epic": "Stores",
+    "story": "Prepare App Store and Google Play release assets",
+    "priority": "P1"
+  }
+]

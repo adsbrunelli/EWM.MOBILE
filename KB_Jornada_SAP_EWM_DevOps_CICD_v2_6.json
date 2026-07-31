@@ -1,0 +1,33 @@
+{
+  "pipeline_stages": [
+    "checkout",
+    "dependency restore",
+    "lint",
+    "unit tests",
+    "SAST",
+    "SCA and license scan",
+    "build",
+    "container scan",
+    "SBOM generation",
+    "sign artifact",
+    "publish artifact",
+    "deploy to development",
+    "integration tests",
+    "deploy to QA",
+    "DAST",
+    "approval gate",
+    "deploy to staging",
+    "performance tests",
+    "change approval",
+    "production deployment",
+    "post-deployment validation"
+  ],
+  "deployment_strategies": [
+    "rolling update",
+    "blue-green",
+    "canary",
+    "feature flags"
+  ],
+  "rollback": "automated rollback based on health checks, error rate and SLO breach",
+  "release_policy": "semantic versioning with signed immutable artifacts"
+}

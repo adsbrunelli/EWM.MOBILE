@@ -1,0 +1,87 @@
+[
+  {
+    "certification_id": "CERT-EWM-FOUNDATION",
+    "path_article_count": 32,
+    "source_matched_article_count": 15,
+    "candidate_item_count": 128,
+    "approved_item_count": 0,
+    "validated_practical_labs": 0,
+    "pilot_completed": false,
+    "psychometric_calibration_completed": false,
+    "publication_status": "BLOCKED",
+    "blocking_reasons": [
+      "No approved live exam items",
+      "No validated practical assessments",
+      "No psychometric calibration",
+      "Technical and pedagogical approvals incomplete"
+    ]
+  },
+  {
+    "certification_id": "CERT-EWM-FUNCTIONAL",
+    "path_article_count": 57,
+    "source_matched_article_count": 33,
+    "candidate_item_count": 228,
+    "approved_item_count": 0,
+    "validated_practical_labs": 0,
+    "pilot_completed": false,
+    "psychometric_calibration_completed": false,
+    "publication_status": "BLOCKED",
+    "blocking_reasons": [
+      "No approved live exam items",
+      "No validated practical assessments",
+      "No psychometric calibration",
+      "Technical and pedagogical approvals incomplete"
+    ]
+  },
+  {
+    "certification_id": "CERT-EWM-ARCHITECT",
+    "path_article_count": 84,
+    "source_matched_article_count": 39,
+    "candidate_item_count": 336,
+    "approved_item_count": 0,
+    "validated_practical_labs": 0,
+    "pilot_completed": false,
+    "psychometric_calibration_completed": false,
+    "publication_status": "BLOCKED",
+    "blocking_reasons": [
+      "No approved live exam items",
+      "No validated practical assessments",
+      "No psychometric calibration",
+      "Technical and pedagogical approvals incomplete"
+    ]
+  },
+  {
+    "certification_id": "CERT-EWM-TECHNICAL",
+    "path_article_count": 31,
+    "source_matched_article_count": 6,
+    "candidate_item_count": 124,
+    "approved_item_count": 0,
+    "validated_practical_labs": 0,
+    "pilot_completed": false,
+    "psychometric_calibration_completed": false,
+    "publication_status": "BLOCKED",
+    "blocking_reasons": [
+      "No approved live exam items",
+      "No validated practical assessments",
+      "No psychometric calibration",
+      "Technical and pedagogical approvals incomplete"
+    ]
+  },
+  {
+    "certification_id": "CERT-EWM-OPERATIONS",
+    "path_article_count": 43,
+    "source_matched_article_count": 17,
+    "candidate_item_count": 172,
+    "approved_item_count": 0,
+    "validated_practical_labs": 0,
+    "pilot_completed": false,
+    "psychometric_calibration_completed": false,
+    "publication_status": "BLOCKED",
+    "blocking_reasons": [
+      "No approved live exam items",
+      "No validated practical assessments",
+      "No psychometric calibration",
+      "Technical and pedagogical approvals incomplete"
+    ]
+  }
+]

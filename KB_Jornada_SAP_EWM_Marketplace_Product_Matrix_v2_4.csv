@@ -1,0 +1,11 @@
+product_type,default_business_model,review_required,entitlement_required
+Course,subscription or one-time purchase,yes,yes
+Learning Path,subscription or bundle,yes,yes
+Practical Lab,one-time or enterprise seat,yes,yes
+Template,one-time purchase,yes,yes
+Prompt Pack,one-time purchase,yes,yes
+Technical Document,subscription or purchase,yes,yes
+Assessment Pack,enterprise license,yes,yes
+Certification Voucher,one-time purchase,yes,yes
+Corporate Bundle,enterprise contract,yes,yes
+Consulting Add-on,service order,yes,yes

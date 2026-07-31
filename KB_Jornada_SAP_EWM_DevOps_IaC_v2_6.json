@@ -1,0 +1,28 @@
+{
+  "terraform_domains": [
+    "network",
+    "identity",
+    "kubernetes",
+    "databases",
+    "cache",
+    "object storage",
+    "dns and certificates",
+    "observability",
+    "security controls",
+    "backup"
+  ],
+  "state_management": {
+    "remote_state": true,
+    "locking": true,
+    "encryption": true,
+    "separate_state_per_environment": true
+  },
+  "policy_as_code": [
+    "approved regions",
+    "mandatory encryption",
+    "mandatory tags",
+    "no public databases",
+    "restricted ingress",
+    "backup required"
+  ]
+}

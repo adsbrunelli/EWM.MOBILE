@@ -1,0 +1,25 @@
+{
+  "targets": {
+    "tier_1_rpo": "15 minutes",
+    "tier_1_rto": "2 hours",
+    "tier_2_rpo": "4 hours",
+    "tier_2_rto": "8 hours"
+  },
+  "scope": [
+    "PostgreSQL",
+    "object storage",
+    "configuration",
+    "secrets metadata",
+    "audit logs",
+    "search indexes reproducible from source",
+    "knowledge graph reproducible from source"
+  ],
+  "controls": [
+    "encrypted backups",
+    "cross-region copy",
+    "immutability",
+    "retention policies",
+    "quarterly restore tests",
+    "annual full DR exercise"
+  ]
+}

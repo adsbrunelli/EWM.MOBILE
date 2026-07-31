@@ -1,0 +1,64 @@
+{
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/marketplace/products",
+      "purpose": "Search and filter published products"
+    },
+    {
+      "method": "GET",
+      "path": "/marketplace/products/{product_id}",
+      "purpose": "Retrieve product details"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/cart/items",
+      "purpose": "Add an item to cart"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/checkout",
+      "purpose": "Create and authorize an order"
+    },
+    {
+      "method": "GET",
+      "path": "/marketplace/orders/{order_id}",
+      "purpose": "Retrieve order status"
+    },
+    {
+      "method": "GET",
+      "path": "/marketplace/entitlements",
+      "purpose": "List user or tenant entitlements"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/entitlements/assign",
+      "purpose": "Assign enterprise seats"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/products",
+      "purpose": "Create seller product draft"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/products/{product_id}/submit",
+      "purpose": "Submit product for review"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/products/{product_id}/publish",
+      "purpose": "Publish approved product"
+    },
+    {
+      "method": "POST",
+      "path": "/marketplace/refunds",
+      "purpose": "Request or execute refund"
+    },
+    {
+      "method": "GET",
+      "path": "/marketplace/sellers/{seller_id}/analytics",
+      "purpose": "Seller analytics"
+    }
+  ]
+}

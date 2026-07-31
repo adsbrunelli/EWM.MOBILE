@@ -1,0 +1,23 @@
+{
+  "default_validity_months": 24,
+  "renewal_window_days_before_expiry": 120,
+  "renewal_options": [
+    {
+      "type": "reassessment",
+      "requirements": [
+        "pass_current_exam_version"
+      ]
+    },
+    {
+      "type": "continuing_education",
+      "requirements": [
+        "minimum_40_learning_hours",
+        "mandatory_release_update_module",
+        "validated_practical_activity",
+        "ethics_and_policy_acknowledgement"
+      ]
+    }
+  ],
+  "grace_period_days": 30,
+  "expired_status_after_grace": true
+}

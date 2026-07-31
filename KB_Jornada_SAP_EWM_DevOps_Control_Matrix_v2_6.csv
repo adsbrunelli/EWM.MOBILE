@@ -1,0 +1,13 @@
+domain,control,priority,evidence
+Source Control,Branch protection,P0,CODEOWNERS and peer review required
+CI,Automated tests,P0,"Unit, integration and security checks"
+Supply Chain,SBOM and signing,P0,Immutable signed artifacts
+IaC,Terraform state security,P0,Remote encrypted and locked state
+Kubernetes,Network policies,P0,Default deny where applicable
+Secrets,Central secret manager,P0,No secrets in source or logs
+Observability,Logs metrics traces,P0,Critical services covered
+SRE,SLO and error budget,P1,User-impact-oriented objectives
+Backup,Restore testing,P0,Quarterly restore evidence
+DR,Full exercise,P1,Annual end-to-end exercise
+FinOps,Cost allocation,P1,"Tenant, service and environment"
+Release,Audited promotion,P0,GitOps and approval gates

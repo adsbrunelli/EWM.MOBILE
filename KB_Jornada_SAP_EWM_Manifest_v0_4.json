@@ -1,0 +1,32 @@
+{
+  "knowledge_base": "Jornada SAP EWM Academy",
+  "release": "0.4.0",
+  "phase": "F3-E2",
+  "status": "AI_ENGINE_BLUEPRINT_READY",
+  "date": "2026-07-31",
+  "inputs": [
+    "KB_Jornada_SAP_EWM_Articles_v0_3.jsonl"
+  ],
+  "metrics": {
+    "articles": 116,
+    "retrieval_chunks": 1856,
+    "graph_edges": 1362,
+    "evaluation_queries": 60,
+    "embedding_vectors_generated": 0,
+    "articles_index_ready": 116
+  },
+  "limitations": [
+    "Embeddings não foram gerados porque o provedor/modelo vetorial ainda não foi definido.",
+    "O conjunto de avaliação possui perguntas e alvos, mas respostas-padrão exigem curadoria técnica.",
+    "Relacionamentos extraídos de sap_objects permanecem candidatos até validação do catálogo SAP.",
+    "A release não altera o status editorial ou técnico dos artigos."
+  ],
+  "artifacts": [
+    "KB_Jornada_SAP_EWM_Articles_v0_4.jsonl",
+    "KB_Jornada_SAP_EWM_AI_Retrieval_Chunks_v0_4.jsonl",
+    "KB_Jornada_SAP_EWM_AI_Graph_Edges_v0_4.jsonl",
+    "KB_Jornada_SAP_EWM_AI_Engine_Config_v0_4.json",
+    "KB_Jornada_SAP_EWM_AI_Evaluation_Set_v0_4.jsonl",
+    "KB_Jornada_SAP_EWM_AI_Engine_Report_v0_4.md"
+  ]
+}

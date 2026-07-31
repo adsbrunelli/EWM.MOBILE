@@ -1,0 +1,28 @@
+{
+  "layers": [
+    "Source Control",
+    "CI/CD",
+    "Artifact Registry",
+    "Infrastructure as Code",
+    "Kubernetes Platform",
+    "Data Services",
+    "Observability",
+    "Security",
+    "Backup and Disaster Recovery",
+    "FinOps"
+  ],
+  "recommended_stack": {
+    "source_control": "GitHub",
+    "ci_cd": "GitHub Actions",
+    "containers": "Docker",
+    "orchestration": "Kubernetes",
+    "iac": "Terraform",
+    "configuration": "Helm + Kustomize",
+    "gitops": "Argo CD",
+    "secrets": "Cloud Secret Manager or HashiCorp Vault",
+    "observability": "OpenTelemetry + Prometheus + Grafana + Loki + Tempo",
+    "security_scanning": "SAST + SCA + container scanning + IaC scanning + DAST",
+    "artifact_registry": "OCI-compatible registry"
+  },
+  "deployment_model": "modular monolith and services deployed as independently versioned workloads"
+}

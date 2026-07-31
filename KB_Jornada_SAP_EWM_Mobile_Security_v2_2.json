@@ -1,0 +1,22 @@
+{
+  "authentication": [
+    "OAuth2",
+    "OpenID Connect",
+    "SSO",
+    "MFA for privileged users"
+  ],
+  "device_security": [
+    "secure token storage",
+    "certificate pinning",
+    "root/jailbreak detection",
+    "biometric unlock optional",
+    "remote session revocation"
+  ],
+  "data_protection": [
+    "TLS 1.2+",
+    "encrypted local database",
+    "no sensitive data in logs",
+    "tenant-aware authorization",
+    "LGPD consent and retention controls"
+  ]
+}

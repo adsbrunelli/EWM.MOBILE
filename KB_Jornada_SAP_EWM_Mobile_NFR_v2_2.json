@@ -1,0 +1,20 @@
+{
+  "performance": {
+    "cold_start_seconds_target": 3,
+    "screen_transition_ms_target": 300,
+    "cached_content_open_ms_target": 500,
+    "crash_free_sessions_target_percent": 99.5
+  },
+  "availability": "dependent on SaaS backend; offline access for downloaded content",
+  "compatibility": {
+    "ios_minimum": "iOS 16",
+    "android_minimum": "Android 10",
+    "tablet_support": true
+  },
+  "quality": {
+    "unit_test_coverage_target_percent": 70,
+    "critical_flow_e2e_coverage": true,
+    "accessibility_test_required": true,
+    "security_test_required": true
+  }
+}

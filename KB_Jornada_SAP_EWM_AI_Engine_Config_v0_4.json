@@ -1,0 +1,202 @@
+{
+  "engine": "Jornada SAP EWM AI Engine",
+  "version": "0.4.0",
+  "phase": "F3-E2",
+  "language_default": "pt-BR",
+  "architecture": {
+    "pattern": "Hybrid GraphRAG",
+    "pipeline": [
+      "query_normalization",
+      "intent_classification",
+      "entity_resolution",
+      "lexical_retrieval",
+      "vector_retrieval",
+      "graph_expansion",
+      "reranking",
+      "evidence_filter",
+      "answer_generation",
+      "citation_validation",
+      "safety_quality_gate"
+    ],
+    "retrieval": {
+      "lexical": {
+        "enabled": true,
+        "top_k": 20,
+        "fields": [
+          "title",
+          "aliases",
+          "keywords",
+          "text"
+        ]
+      },
+      "vector": {
+        "enabled": true,
+        "status": "REQUIRES_EMBEDDING_PROVIDER",
+        "top_k": 20,
+        "metric": "cosine"
+      },
+      "graph": {
+        "enabled": true,
+        "max_hops": 2,
+        "relations": [
+          "REFERENCES",
+          "DISCUSSES",
+          "MENTIONS_OBJECT"
+        ]
+      },
+      "reranker": {
+        "enabled": true,
+        "top_n": 8
+      },
+      "final_context_chunks": 8
+    }
+  },
+  "intent_routes": [
+    {
+      "intent": "concept_explanation",
+      "signals": [
+        "o que é",
+        "conceito",
+        "explique"
+      ],
+      "preferred_sections": [
+        "executive_summary",
+        "concepts",
+        "functional_architecture"
+      ]
+    },
+    {
+      "intent": "configuration",
+      "signals": [
+        "configurar",
+        "IMG",
+        "customizing"
+      ],
+      "preferred_sections": [
+        "customizing",
+        "master_data",
+        "sap_objects"
+      ]
+    },
+    {
+      "intent": "process_flow",
+      "signals": [
+        "fluxo",
+        "processo",
+        "passo a passo"
+      ],
+      "preferred_sections": [
+        "process",
+        "flow",
+        "business_context"
+      ]
+    },
+    {
+      "intent": "troubleshooting",
+      "signals": [
+        "erro",
+        "dump",
+        "não cria",
+        "falha",
+        "diagnóstico"
+      ],
+      "preferred_sections": [
+        "troubleshooting",
+        "monitoring",
+        "sap_objects"
+      ]
+    },
+    {
+      "intent": "integration",
+      "signals": [
+        "integração",
+        "qRFC",
+        "IDoc",
+        "API"
+      ],
+      "preferred_sections": [
+        "integrations",
+        "technical_architecture",
+        "monitoring"
+      ]
+    },
+    {
+      "intent": "laboratory",
+      "signals": [
+        "laboratório",
+        "exercício",
+        "prática"
+      ],
+      "preferred_sections": [
+        "laboratory",
+        "master_data",
+        "customizing"
+      ]
+    },
+    {
+      "intent": "project_case",
+      "signals": [
+        "caso real",
+        "projeto",
+        "cliente"
+      ],
+      "preferred_sections": [
+        "case_study",
+        "business_context",
+        "troubleshooting"
+      ]
+    }
+  ],
+  "evidence_policy": {
+    "minimum_chunks": 2,
+    "minimum_distinct_articles": 1,
+    "official_claims_require": [
+      "official_validation.status == SOURCE_MATCHED",
+      "official source present in context"
+    ],
+    "labels": {
+      "official": "Confirmado em fonte oficial SAP",
+      "project": "Experiência de projeto",
+      "inference": "Inferência técnica",
+      "draft": "Conteúdo em revisão"
+    },
+    "insufficient_evidence_action": "ABSTAIN_OR_QUALIFY"
+  },
+  "answer_contract": {
+    "required_fields": [
+      "answer",
+      "evidence",
+      "confidence",
+      "limitations",
+      "related_content"
+    ],
+    "citation_format": "[article_id#section-part]",
+    "max_uncited_claims": 0,
+    "confidence_levels": [
+      "high",
+      "medium",
+      "low"
+    ]
+  },
+  "guardrails": [
+    "Não inventar transações, tabelas, BAdIs, classes, APIs, SAP Notes ou caminhos IMG.",
+    "Não tratar sap_objects com classificação pendente como catálogo oficial validado.",
+    "Não misturar releases SAP sem explicitar aplicabilidade.",
+    "Não expor dados confidenciais de clientes em respostas públicas.",
+    "Quando evidência for insuficiente, declarar a lacuna e indicar validação necessária."
+  ],
+  "deployment_interfaces": [
+    "REST API",
+    "GraphQL",
+    "GPT Knowledge",
+    "NotebookLM export",
+    "Mobile backend"
+  ],
+  "observability": {
+    "log_query": true,
+    "log_retrieved_chunks": true,
+    "log_graph_path": true,
+    "log_answer_citations": true,
+    "pii_redaction": true
+  }
+}

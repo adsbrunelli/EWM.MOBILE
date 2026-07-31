@@ -1,0 +1,72 @@
+[
+  {
+    "epic": "Catalog Foundation",
+    "story": "Implement product, SKU, taxonomy and release models",
+    "priority": "P0"
+  },
+  {
+    "epic": "Seller Portal",
+    "story": "Implement seller onboarding and product submission",
+    "priority": "P0"
+  },
+  {
+    "epic": "Review Workflow",
+    "story": "Implement technical, editorial and licensing approval gates",
+    "priority": "P0"
+  },
+  {
+    "epic": "Discovery",
+    "story": "Implement search, filters, ranking and recommendations",
+    "priority": "P0"
+  },
+  {
+    "epic": "Cart and Checkout",
+    "story": "Implement cart, pricing and checkout orchestration",
+    "priority": "P0"
+  },
+  {
+    "epic": "Orders",
+    "story": "Implement orders, payment status and invoices",
+    "priority": "P0"
+  },
+  {
+    "epic": "Entitlements",
+    "story": "Implement individual and enterprise access grants",
+    "priority": "P0"
+  },
+  {
+    "epic": "Enterprise Seats",
+    "story": "Implement seat pools, assignment and utilization",
+    "priority": "P1"
+  },
+  {
+    "epic": "Refunds",
+    "story": "Implement refund and access revocation workflow",
+    "priority": "P1"
+  },
+  {
+    "epic": "Ratings",
+    "story": "Implement verified ratings and moderated reviews",
+    "priority": "P1"
+  },
+  {
+    "epic": "Settlements",
+    "story": "Implement commissions, payout and reconciliation",
+    "priority": "P1"
+  },
+  {
+    "epic": "Analytics",
+    "story": "Implement marketplace and seller dashboards",
+    "priority": "P1"
+  },
+  {
+    "epic": "Security",
+    "story": "Implement anti-fraud, audit and download protection",
+    "priority": "P0"
+  },
+  {
+    "epic": "API",
+    "story": "Expose partner and enterprise marketplace APIs",
+    "priority": "P1"
+  }
+]

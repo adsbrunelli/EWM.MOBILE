@@ -1,0 +1,32 @@
+{
+  "catalog_taxonomy": [
+    "Inbound",
+    "Outbound",
+    "Internal Warehouse",
+    "Production Integration",
+    "RF",
+    "MFS",
+    "Master Data",
+    "Integration",
+    "Development",
+    "Troubleshooting",
+    "Architecture",
+    "Certification"
+  ],
+  "ranking_signals": [
+    "relevance",
+    "quality score",
+    "completion rate",
+    "rating confidence",
+    "freshness",
+    "SAP version match",
+    "learner profile",
+    "commercial priority"
+  ],
+  "recommendation_rules": [
+    "do not recommend incompatible SAP versions without warning",
+    "prefer prerequisite-compliant content",
+    "separate sponsored placement from organic ranking",
+    "explain recommendation rationale"
+  ]
+}

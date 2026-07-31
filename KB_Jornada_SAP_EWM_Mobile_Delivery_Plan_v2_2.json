@@ -1,0 +1,67 @@
+[
+  {
+    "wave": "M0",
+    "name": "Foundation",
+    "sprints": 1,
+    "outputs": [
+      "Flutter base",
+      "CI/CD",
+      "flavors",
+      "design tokens"
+    ]
+  },
+  {
+    "wave": "M1",
+    "name": "Identity and Shell",
+    "sprints": 1,
+    "outputs": [
+      "login",
+      "MFA",
+      "navigation",
+      "profile"
+    ]
+  },
+  {
+    "wave": "M2",
+    "name": "Learning Core",
+    "sprints": 2,
+    "outputs": [
+      "catalog",
+      "paths",
+      "player",
+      "article reader"
+    ]
+  },
+  {
+    "wave": "M3",
+    "name": "AI and Search",
+    "sprints": 1,
+    "outputs": [
+      "assistant",
+      "citations",
+      "hybrid search"
+    ]
+  },
+  {
+    "wave": "M4",
+    "name": "Offline and Engagement",
+    "sprints": 2,
+    "outputs": [
+      "downloads",
+      "sync",
+      "flashcards",
+      "push"
+    ]
+  },
+  {
+    "wave": "M5",
+    "name": "Hardening and Stores",
+    "sprints": 1,
+    "outputs": [
+      "security",
+      "accessibility",
+      "performance",
+      "store submission"
+    ]
+  }
+]

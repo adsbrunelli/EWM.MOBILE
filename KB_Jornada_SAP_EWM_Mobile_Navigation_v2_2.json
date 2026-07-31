@@ -1,0 +1,23 @@
+{
+  "primary_tabs": [
+    "Início",
+    "Aprender",
+    "Biblioteca",
+    "Assistente IA",
+    "Perfil"
+  ],
+  "secondary_routes": [
+    "Cursos",
+    "Trilhas",
+    "Aulas",
+    "Laboratórios",
+    "Flashcards",
+    "Avaliações",
+    "Downloads",
+    "Notificações",
+    "Certificações",
+    "Configurações",
+    "Suporte"
+  ],
+  "admin_mobile_scope": "restricted; operational approval and monitoring only"
+}

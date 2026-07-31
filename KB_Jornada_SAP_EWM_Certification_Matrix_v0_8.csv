@@ -1,0 +1,6 @@
+certification_id,certification_name,level,path_id,question_count,duration_minutes,passing_score,theory_weight,practical_weight,validity_months,publication_status
+CERT-EWM-FOUNDATION,Jornada SAP EWM Academy — Foundation,Fundacional,PATH-001,60,90,75,80,20,24,BLOCKED
+CERT-EWM-FUNCTIONAL,Jornada SAP EWM Academy — Functional Consultant,Intermediário,PATH-002,80,150,80,65,35,24,BLOCKED
+CERT-EWM-ARCHITECT,Jornada SAP EWM Academy — Solution Architect,Avançado,PATH-003,100,210,85,50,50,24,BLOCKED
+CERT-EWM-TECHNICAL,Jornada SAP EWM Academy — Technical Integration,Avançado,PATH-004,80,180,82,55,45,24,BLOCKED
+CERT-EWM-OPERATIONS,Jornada SAP EWM Academy — Operations & Support,Intermediário,PATH-005,70,120,80,60,40,24,BLOCKED

@@ -1,0 +1,41 @@
+{
+  "Platform Owner": [
+    "global governance",
+    "commission rules",
+    "seller approval",
+    "catalog controls"
+  ],
+  "Marketplace Admin": [
+    "catalog moderation",
+    "pricing review",
+    "refund operations",
+    "reporting"
+  ],
+  "Seller": [
+    "product creation",
+    "pricing proposal",
+    "release submission",
+    "sales analytics"
+  ],
+  "Reviewer": [
+    "technical review",
+    "editorial review",
+    "license review"
+  ],
+  "Buyer Admin": [
+    "corporate purchase",
+    "seat assignment",
+    "invoice access"
+  ],
+  "Learner": [
+    "purchase",
+    "consume",
+    "rate",
+    "review"
+  ],
+  "Finance Operator": [
+    "settlement",
+    "tax records",
+    "payout reconciliation"
+  ]
+}

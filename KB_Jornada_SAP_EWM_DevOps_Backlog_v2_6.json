@@ -1,0 +1,72 @@
+[
+  {
+    "epic": "Platform Foundation",
+    "story": "Create cloud accounts, landing zone and environment separation",
+    "priority": "P0"
+  },
+  {
+    "epic": "Source Governance",
+    "story": "Configure repositories, branch protection and CODEOWNERS",
+    "priority": "P0"
+  },
+  {
+    "epic": "CI Pipeline",
+    "story": "Implement build, tests, security scans, SBOM and signing",
+    "priority": "P0"
+  },
+  {
+    "epic": "CD and GitOps",
+    "story": "Implement Argo CD promotion and rollback workflows",
+    "priority": "P0"
+  },
+  {
+    "epic": "Infrastructure as Code",
+    "story": "Create Terraform modules and policy-as-code controls",
+    "priority": "P0"
+  },
+  {
+    "epic": "Kubernetes Platform",
+    "story": "Provision clusters, namespaces, ingress and autoscaling",
+    "priority": "P0"
+  },
+  {
+    "epic": "Secrets and Identity",
+    "story": "Implement workload identity and centralized secrets",
+    "priority": "P0"
+  },
+  {
+    "epic": "Observability",
+    "story": "Implement logs, metrics, traces, dashboards and alerts",
+    "priority": "P0"
+  },
+  {
+    "epic": "SRE",
+    "story": "Define SLOs, error budgets, on-call and runbooks",
+    "priority": "P1"
+  },
+  {
+    "epic": "Backup and DR",
+    "story": "Implement backup, restore testing and DR environment",
+    "priority": "P0"
+  },
+  {
+    "epic": "Security Operations",
+    "story": "Implement runtime security, incident response and access reviews",
+    "priority": "P1"
+  },
+  {
+    "epic": "FinOps",
+    "story": "Implement tagging, budgets, unit economics and cost allocation",
+    "priority": "P1"
+  },
+  {
+    "epic": "Performance",
+    "story": "Implement load, stress and capacity test pipelines",
+    "priority": "P1"
+  },
+  {
+    "epic": "Release Governance",
+    "story": "Implement release gates, approvals and evidence retention",
+    "priority": "P0"
+  }
+]

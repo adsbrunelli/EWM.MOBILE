@@ -1,0 +1,21 @@
+id,screen,priority
+MOB-001,Splash,MVP
+MOB-002,Onboarding,MVP
+MOB-003,Login / SSO,MVP
+MOB-004,MFA,MVP
+MOB-005,Home Dashboard,MVP
+MOB-006,Course Catalog,MVP
+MOB-007,Learning Path,MVP
+MOB-008,Course Player,MVP
+MOB-009,Article Reader,MVP
+MOB-010,AI Assistant,MVP
+MOB-011,Hybrid Search,MVP
+MOB-012,Flashcards,MVP
+MOB-013,Formative Assessment,MVP
+MOB-014,Downloads / Offline,MVP
+MOB-015,Notifications,MVP
+MOB-016,Profile and Progress,MVP
+MOB-017,Certificates,POST_MVP
+MOB-018,Marketplace,POST_MVP
+MOB-019,Practical Labs,POST_MVP
+MOB-020,Tenant Branding,POST_MVP

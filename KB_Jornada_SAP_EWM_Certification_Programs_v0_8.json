@@ -1,0 +1,87 @@
+[
+  {
+    "id": "CERT-EWM-FOUNDATION",
+    "name": "Jornada SAP EWM Academy — Foundation",
+    "level": "Fundacional",
+    "target_audience": "Profissionais iniciantes, key users e analistas",
+    "source_path_id": "PATH-001",
+    "validity_months": 24,
+    "exam_duration_minutes": 90,
+    "question_count": 60,
+    "passing_score": 75,
+    "practical_weight": 20,
+    "theory_weight": 80,
+    "attempt_policy": {
+      "max_attempts_per_30_days": 2,
+      "cooldown_days_after_failure": 7
+    }
+  },
+  {
+    "id": "CERT-EWM-FUNCTIONAL",
+    "name": "Jornada SAP EWM Academy — Functional Consultant",
+    "level": "Intermediário",
+    "target_audience": "Consultores funcionais SAP EWM",
+    "source_path_id": "PATH-002",
+    "validity_months": 24,
+    "exam_duration_minutes": 150,
+    "question_count": 80,
+    "passing_score": 80,
+    "practical_weight": 35,
+    "theory_weight": 65,
+    "attempt_policy": {
+      "max_attempts_per_30_days": 2,
+      "cooldown_days_after_failure": 14
+    }
+  },
+  {
+    "id": "CERT-EWM-ARCHITECT",
+    "name": "Jornada SAP EWM Academy — Solution Architect",
+    "level": "Avançado",
+    "target_audience": "Arquitetos e consultores especialistas",
+    "source_path_id": "PATH-003",
+    "validity_months": 24,
+    "exam_duration_minutes": 210,
+    "question_count": 100,
+    "passing_score": 85,
+    "practical_weight": 50,
+    "theory_weight": 50,
+    "attempt_policy": {
+      "max_attempts_per_60_days": 2,
+      "cooldown_days_after_failure": 21
+    }
+  },
+  {
+    "id": "CERT-EWM-TECHNICAL",
+    "name": "Jornada SAP EWM Academy — Technical Integration",
+    "level": "Avançado",
+    "target_audience": "Desenvolvedores ABAP e arquitetos de integração",
+    "source_path_id": "PATH-004",
+    "validity_months": 24,
+    "exam_duration_minutes": 180,
+    "question_count": 80,
+    "passing_score": 82,
+    "practical_weight": 45,
+    "theory_weight": 55,
+    "attempt_policy": {
+      "max_attempts_per_60_days": 2,
+      "cooldown_days_after_failure": 21
+    }
+  },
+  {
+    "id": "CERT-EWM-OPERATIONS",
+    "name": "Jornada SAP EWM Academy — Operations & Support",
+    "level": "Intermediário",
+    "target_audience": "Operações, AMS, hypercare e supervisão",
+    "source_path_id": "PATH-005",
+    "validity_months": 24,
+    "exam_duration_minutes": 120,
+    "question_count": 70,
+    "passing_score": 80,
+    "practical_weight": 40,
+    "theory_weight": 60,
+    "attempt_policy": {
+      "max_attempts_per_30_days": 2,
+      "cooldown_days_after_failure": 14
+    }
+  }
+]

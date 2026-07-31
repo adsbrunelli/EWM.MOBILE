@@ -1,0 +1,85 @@
+[
+  {
+    "wave": 0,
+    "name": "Mobilização e Fundação",
+    "duration_sprints": 1,
+    "epics": [
+      "EPIC-01",
+      "EPIC-10"
+    ],
+    "exit_criteria": [
+      "arquitetura aprovada",
+      "ambientes DEV/QA disponíveis",
+      "CI/CD operacional"
+    ]
+  },
+  {
+    "wave": 1,
+    "name": "Conteúdo Governado",
+    "duration_sprints": 2,
+    "epics": [
+      "EPIC-02",
+      "EPIC-03"
+    ],
+    "exit_criteria": [
+      "116 artigos migrados",
+      "workflow funcional",
+      "RBAC validado"
+    ]
+  },
+  {
+    "wave": 2,
+    "name": "Busca e Assistente",
+    "duration_sprints": 2,
+    "epics": [
+      "EPIC-04",
+      "EPIC-05"
+    ],
+    "exit_criteria": [
+      "chunks indexados",
+      "benchmark executado",
+      "citações e abstenção funcionais"
+    ]
+  },
+  {
+    "wave": 3,
+    "name": "Aprendizagem",
+    "duration_sprints": 2,
+    "epics": [
+      "EPIC-06",
+      "EPIC-07"
+    ],
+    "exit_criteria": [
+      "trilhas publicadas em piloto",
+      "progresso e flashcards operacionais"
+    ]
+  },
+  {
+    "wave": 4,
+    "name": "Analytics e Publicação",
+    "duration_sprints": 1,
+    "epics": [
+      "EPIC-08",
+      "EPIC-09"
+    ],
+    "exit_criteria": [
+      "dashboards MVP",
+      "exports versionados",
+      "telemetria validada"
+    ]
+  },
+  {
+    "wave": 5,
+    "name": "UAT e Go-Live",
+    "duration_sprints": 1,
+    "epics": [
+      "EPIC-01",
+      "EPIC-10"
+    ],
+    "exit_criteria": [
+      "UAT aprovado",
+      "restore e rollback testados",
+      "go-live checklist aprovado"
+    ]
+  }
+]

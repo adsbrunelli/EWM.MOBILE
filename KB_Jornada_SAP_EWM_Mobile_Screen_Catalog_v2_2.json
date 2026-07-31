@@ -1,0 +1,102 @@
+[
+  {
+    "id": "MOB-001",
+    "screen": "Splash",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-002",
+    "screen": "Onboarding",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-003",
+    "screen": "Login / SSO",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-004",
+    "screen": "MFA",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-005",
+    "screen": "Home Dashboard",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-006",
+    "screen": "Course Catalog",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-007",
+    "screen": "Learning Path",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-008",
+    "screen": "Course Player",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-009",
+    "screen": "Article Reader",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-010",
+    "screen": "AI Assistant",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-011",
+    "screen": "Hybrid Search",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-012",
+    "screen": "Flashcards",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-013",
+    "screen": "Formative Assessment",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-014",
+    "screen": "Downloads / Offline",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-015",
+    "screen": "Notifications",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-016",
+    "screen": "Profile and Progress",
+    "priority": "MVP"
+  },
+  {
+    "id": "MOB-017",
+    "screen": "Certificates",
+    "priority": "POST_MVP"
+  },
+  {
+    "id": "MOB-018",
+    "screen": "Marketplace",
+    "priority": "POST_MVP"
+  },
+  {
+    "id": "MOB-019",
+    "screen": "Practical Labs",
+    "priority": "POST_MVP"
+  },
+  {
+    "id": "MOB-020",
+    "screen": "Tenant Branding",
+    "priority": "POST_MVP"
+  }
+]
